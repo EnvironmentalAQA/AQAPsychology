@@ -1141,6 +1141,1647 @@
  },
  {
   "paper": "1",
+  "series": "JUN17",
+  "label": "June 2017",
+  "qp": "AQA-7182-1-QP-JUN17.pdf",
+  "ms": "AQA-7182-1-MS-JUN17.pdf",
+  "er": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "1-JUN17-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify the type of data in this experiment. Explain your answer."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN17-01.png",
+    "size": [
+     738,
+     207
+    ],
+    "ms_page": 4,
+    "ms_img": "1-JUN17-01-ms.png",
+    "ms_size": [
+     703,
+     803
+    ]
+   },
+   {
+    "id": "1-JUN17-02",
+    "q": 2,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Using your knowledge of social influence, explain the likely outcome of this experiment."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "1-JUN17-02.png",
+    "size": [
+     738,
+     406
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN17-02-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN17-03",
+    "q": 3,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "For this study, the researchers had to use different participants in each condition and this could have affected the results. Outline one way in which the researchers could have addressed this issue."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-JUN17-03.png",
+    "size": [
+     738,
+     573
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN17-03-ms.png",
+    "ms_size": [
+     703,
+     963
+    ]
+   },
+   {
+    "id": "1-JUN17-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space In order to analyse the difference in the number of participants who completed the questionnaire in each condition, the researchers used a chi-squared test. Apart from reference to the level of measurement, give two reasons why the researchers used the chi-squared test."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "1-JUN17-04.png",
+    "size": [
+     738,
+     644
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN17-04-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN17-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space The calculated value of chi-squared in the experiment described on page 2 is 3.97 Table 1: Critical values for the chi-squared test Level of significance df 0.1 0.05 0.02 0.01 1 2.71 3.84 5.41 6.64 The calculated value of chi-squared should be equal to or greater than the critical value to be statistically significant. With reference to the critical values in Table 1 , explain whether or not the calculated value of chi-squared is significant at the 5% level."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "1-JUN17-05.png",
+    "size": [
+     738,
+     223
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN17-05-ms.png",
+    "ms_size": [
+     703,
+     694
+    ]
+   },
+   {
+    "id": "1-JUN17-06",
+    "q": 6,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Discuss the authoritarian personality as an explanation for obedience."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "1-JUN17-06.png",
+    "size": [
+     738,
+     1541
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN17-06-ms.png",
+    "ms_size": [
+     703,
+     973
+    ]
+   },
+   {
+    "id": "1-JUN17-07",
+    "q": 7,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Outline one alternative explanation for obedience."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "1-JUN17-07.png",
+    "size": [
+     738,
+     651
+    ],
+    "ms_page": 8,
+    "ms_img": "1-JUN17-07-ms.png",
+    "ms_size": [
+     703,
+     452
+    ]
+   },
+   {
+    "id": "1-JUN17-08",
+    "q": 8,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Memory Answer all questions in this section. Two types of long-term memory are procedural memory and episodic memory. Explain two differences between procedural memory and episodic memory."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "1-JUN17-08.png",
+    "size": [
+     738,
+     1028
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN17-08-ms.png",
+    "ms_size": [
+     703,
+     613
+    ]
+   },
+   {
+    "id": "1-JUN17-09",
+    "q": 9,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Turn over for the next question In an investigation into memory, participants were presented with two different lists of words. List A List B Flip Huge Flit Large Flop Great Flap Giant Flab Vast Flan Mighty Flat Epic After seeing the lists, participants were tested on their ability to recall the words. When tested immediately, participants found it more difficult to recall the words from List A in the correct order. When tested after 30 minutes, participants found it more difficult to recall the words from List B in the correct order. Using your knowledge of coding in memory, explain these findings."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "1-JUN17-09.png",
+    "size": [
+     738,
+     618
+    ],
+    "ms_page": 10,
+    "ms_img": "1-JUN17-09-ms.png",
+    "ms_size": [
+     703,
+     398
+    ]
+   },
+   {
+    "id": "1-JUN17-10",
+    "q": 10,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Outline and evaluate research (theories and/or studies) into the effects of misleading information on eyewitness testimony."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     11,
+     13
+    ],
+    "img": "1-JUN17-10.png",
+    "size": [
+     738,
+     2446
+    ],
+    "ms_page": 11,
+    "ms_img": "1-JUN17-10-ms.png",
+    "ms_size": [
+     703,
+     1147
+    ]
+   },
+   {
+    "id": "1-JUN17-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "You may use this space to plan your answer. Extra space Attachment Answer all questions in this section. For each multiple-choice question, completely fill in the circle alongside the appropriate answer. CORRECT METHOD WRONG METHODS If you want to change your answer you must cross out your original answer as shown. If you wish to return to an answer previously crossed out, ring the answer you now wish to select as shown. Which two of the following are associated with an insecure-resistant attachment type? Choose two from the options A , B , C , D and E ."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "1-JUN17-11.png",
+    "size": [
+     738,
+     298
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN17-11-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN17-12",
+    "q": 12,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "A Extreme stranger anxiety B Indifference when the mother leaves the room C Low willingness to explore the new environment D Moderate levels of separation anxiety E Obvious joy when reunited with the mother Name three of the stages of attachment identified by Schaffer."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "1-JUN17-12.png",
+    "size": [
+     738,
+     307
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN17-12-ms.png",
+    "ms_size": [
+     703,
+     515
+    ]
+   },
+   {
+    "id": "1-JUN17-13",
+    "q": 13,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "What is meant by ‘reciprocity’ in the context of caregiver-infant interaction?"
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN17-13.png",
+    "size": [
+     738,
+     205
+    ],
+    "ms_page": 14,
+    "ms_img": "1-JUN17-13-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN17-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Briefly evaluate research into caregiver-infant interaction."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "1-JUN17-14.png",
+    "size": [
+     738,
+     932
+    ],
+    "ms_page": 14,
+    "ms_img": "1-JUN17-14-ms.png",
+    "ms_size": [
+     703,
+     906
+    ]
+   },
+   {
+    "id": "1-JUN17-15",
+    "q": 15,
+    "marks": 5,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "Extra space Anca is an orphan who has recently been adopted by a British couple. Before being adopted, Anca lived in an institution with lots of other children in very poor conditions. Her new parents are understandably concerned about how Anca’s early experiences may affect her in the future. Use your knowledge of the effects of institutionalisation to advise Anca’s new parents about what to expect."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-JUN17-15.png",
+    "size": [
+     738,
+     447
+    ],
+    "ms_page": 15,
+    "ms_img": "1-JUN17-15-ms.png",
+    "ms_size": [
+     703,
+     704
+    ]
+   },
+   {
+    "id": "1-JUN17-16",
+    "q": 16,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Turn over for the next question Discuss findings of research into cultural variations in attachment."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16,
+     17,
+     18
+    ],
+    "img": "1-JUN17-16.png",
+    "size": [
+     738,
+     2476
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN17-16-ms.png",
+    "ms_size": [
+     703,
+     910
+    ]
+   },
+   {
+    "id": "1-JUN17-17",
+    "q": 17,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space Psychopathology Answer all questions in this section. For each multiple-choice question, completely fill in the circle alongside the appropriate answer. CORRECT METHOD WRONG METHODS If you want to change your answer you must cross out your original answer as shown. If you wish to return to an answer previously crossed out, ring the answer you now wish to select as shown. Which two of the following are cognitive characteristics of obsessive compulsive disorder (OCD)? Choose two from the options A , B , C , D and E ."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "1-JUN17-17.png",
+    "size": [
+     738,
+     353
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN17-17-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN17-18",
+    "q": 18,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A Awareness that behaviour is irrational B Compulsions C Disgust D High anxiety E Obsessions Outline one or more ways in which behaviourists treat phobias."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19,
+     20
+    ],
+    "img": "1-JUN17-18.png",
+    "size": [
+     738,
+     1171
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN17-18-ms.png",
+    "ms_size": [
+     703,
+     928
+    ]
+   },
+   {
+    "id": "1-JUN17-19",
+    "q": 19,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Rob is a sixth form student who has started hearing voices in his head. The voices come often, are usually threatening and make Rob feel frightened. The voices are making it difficult for Rob to complete his homework properly and he is worried about how this may affect his chances of going to university. Rob has not told anyone about his experiences, but his parents and teachers have noticed that he appears distracted, anxious and untidy. Outline and evaluate failure to function adequately and deviation from ideal mental health as definitions of abnormality. Refer to the experiences of Rob in your answer. You may use this space to plan your answer. Extra space"
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     22
+    ],
+    "img": "1-JUN17-19.png",
+    "size": [
+     738,
+     1938
+    ],
+    "ms_page": 18,
+    "ms_img": "1-JUN17-19-ms.png",
+    "ms_size": [
+     703,
+     2314
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "AQA-7182-1-QP-JUN18.pdf",
+  "ms": "AQA-7182-1-MS-JUN18.pdf",
+  "er": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "1-JUN18-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Outline what is meant by ‘agentic state’ as an explanation for obedience."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN18-01.png",
+    "size": [
+     738,
+     338
+    ],
+    "ms_page": 4,
+    "ms_img": "1-JUN18-01-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN18-02",
+    "q": 2,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Jenny is a psychology teacher who works with six other teachers in the department. Jenny believes strongly that homework should not be graded as it distracts students from reading verbal feedback on their work. She would like her colleagues to stop grading work. The other members of the department do not agree but have told Jenny they are willing to have a meeting about it. Using your knowledge of minority influence, explain how Jenny might be able to persuade the rest of the department to accept her view."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "1-JUN18-02.png",
+    "size": [
+     738,
+     997
+    ],
+    "ms_page": 4,
+    "ms_img": "1-JUN18-02-ms.png",
+    "ms_size": [
+     703,
+     987
+    ]
+   },
+   {
+    "id": "1-JUN18-03",
+    "q": 3,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Psychologists investigating social influence have discovered several reasons why people conform. Discuss what psychological research has told us about why people conform."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     6,
+     8
+    ],
+    "img": "1-JUN18-03.png",
+    "size": [
+     738,
+     2128
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN18-03-ms.png",
+    "ms_size": [
+     703,
+     1311
+    ]
+   },
+   {
+    "id": "1-JUN18-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "You may use this space to plan your answer. Extra space Memory Answer all questions in this section. A researcher investigated the working memory model using a laboratory experiment. Forty students from a local college volunteered to take part. In Condition A , 20 students performed the following two tasks at the same time: • mentally counting backwards from 100 • tracking coloured shapes on a computer screen. In Condition B , 20 different students performed the following two tasks at the same time: • mentally counting backwards from 100 • reading a poem out loud. The researcher predicted that the performance of students in Condition A would be better than the performance of students in Condition B . Name the two components of working memory that would be involved in the performance of the tasks in Condition A ."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "1-JUN18-04.png",
+    "size": [
+     738,
+     229
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN18-04-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN18-05",
+    "q": 5,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Mentally counting backwards from 100: Tracking coloured shapes on a computer screen: Briefly explain two ways in which the working memory experiment described above could be improved."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "1-JUN18-05.png",
+    "size": [
+     738,
+     709
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN18-05-ms.png",
+    "ms_size": [
+     703,
+     990
+    ]
+   },
+   {
+    "id": "1-JUN18-06",
+    "q": 6,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Discuss one strength of the working memory model."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "1-JUN18-06.png",
+    "size": [
+     738,
+     608
+    ],
+    "ms_page": 8,
+    "ms_img": "1-JUN18-06-ms.png",
+    "ms_size": [
+     703,
+     604
+    ]
+   },
+   {
+    "id": "1-JUN18-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Extra space Describe the cognitive interview. box"
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-JUN18-07.png",
+    "size": [
+     738,
+     596
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN18-07-ms.png",
+    "ms_size": [
+     703,
+     701
+    ]
+   },
+   {
+    "id": "1-JUN18-08",
+    "q": 8,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Aaron was upset as he left the Spanish exam. In the unfamiliar room and full of nerves, his mind had gone completely blank. He was regretting studying both French and Spanish because he was sure he had mixed up lots of the words. Outline one explanation of forgetting. How might this explanation account for Aaron’s poor performance in the Spanish exam?"
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-JUN18-08.png",
+    "size": [
+     738,
+     412
+    ],
+    "ms_page": 10,
+    "ms_img": "1-JUN18-08-ms.png",
+    "ms_size": [
+     703,
+     855
+    ]
+   },
+   {
+    "id": "1-JUN18-09",
+    "q": 9,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Briefly evaluate the explanation of forgetting you have outlined in your answer to Question 08 ."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "1-JUN18-09.png",
+    "size": [
+     738,
+     1137
+    ],
+    "ms_page": 11,
+    "ms_img": "1-JUN18-09-ms.png",
+    "ms_size": [
+     703,
+     861
+    ]
+   },
+   {
+    "id": "1-JUN18-10",
+    "q": 10,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space Attachment Answer all questions in this section. State two effects of institutionalisation."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "1-JUN18-10.png",
+    "size": [
+     738,
+     208
+    ],
+    "ms_page": 12,
+    "ms_img": "1-JUN18-10-ms.png",
+    "ms_size": [
+     703,
+     441
+    ]
+   },
+   {
+    "id": "1-JUN18-11",
+    "q": 11,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Outline how Lorenz and Harlow studied attachment using animals."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "1-JUN18-11.png",
+    "size": [
+     738,
+     841
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN18-11-ms.png",
+    "ms_size": [
+     703,
+     736
+    ]
+   },
+   {
+    "id": "1-JUN18-12",
+    "q": 12,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Two mothers at the toddler and parent group are chatting. “I always felt sorry for my husband when Millie was a baby. He used to say his bond with Millie was not as strong as mine because I was breastfeeding.” “I’m not sure”, replies the other mother. “I think there’s something about a mother’s love that makes it more special anyway – and so important for future development.” Discuss the learning theory of attachment and Bowlby’s monotropic theory of attachment. Refer to the conversation above in your answer."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13,
+     15,
+     18
+    ],
+    "img": "1-JUN18-12.png",
+    "size": [
+     738,
+     2735
+    ],
+    "ms_page": 14,
+    "ms_img": "1-JUN18-12-ms.png",
+    "ms_size": [
+     703,
+     1542
+    ]
+   },
+   {
+    "id": "1-JUN18-13",
+    "q": 13,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "You may use this space to plan your answer. Extra space Psychopathology Answer all questions in this section. For each question completely fill in the circle alongside the appropriate answer. CORRECT METHOD WRONG METHODS If you want to change your answer you must cross out your original answer as shown. If you wish to return to an answer previously crossed out, ring the answer you now wish to select as shown. You may do your working in the blank space around each question but this will not be marked. Do not use additional sheets for this working. A researcher studying depression wanted to see whether or not there was a relationship between level of self-esteem and negative schema score. She constructed two questionnaires and asked ten people who had been diagnosed with depression to complete them. One questionnaire measured the participant’s level of self-esteem. A low score (out of 50) indicated low self-esteem. The other questionnaire measured whether the participant showed evidence of negative schema. A low score (out of 50) indicated evidence of negative schema. The two sets of results for each participant are shown in the table below. Table 1 Self-esteem score and negative schema score for each patient Participant 1 2 3 4 5 6 7 8 9 10 Self-esteem score 8 9 9 11 13 17 18 18 20 22 Negative schema score 11 15 13 18 12 14 20 16 17 19 Is negative schema score best described as measuring a cognitive, emotional or behavioural characteristic of depression? Shade one box only. A Cognitive B Emotional C Behavioural"
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "1-JUN18-13.png",
+    "size": [
+     738,
+     264
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN18-13-ms.png",
+    "ms_size": [
+     703,
+     381
+    ]
+   },
+   {
+    "id": "1-JUN18-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Draw a suitable graphical display to represent the data in Table 1 . Label your graph Do not write appropriately."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "1-JUN18-14.png",
+    "size": [
+     738,
+     790
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN18-14-ms.png",
+    "ms_size": [
+     703,
+     1295
+    ]
+   },
+   {
+    "id": "1-JUN18-15",
+    "q": 15,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Title: The researcher analysed the data in Table 1 using a Spearman’s rho statistical test. With reference to level of measurement, explain why Spearman’s rho is an appropriate statistical test for this data."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "1-JUN18-15.png",
+    "size": [
+     738,
+     246
+    ],
+    "ms_page": 19,
+    "ms_img": "1-JUN18-15-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN18-16",
+    "q": 16,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Estimate the correlation coefficient most likely to result from analysis of the data in Table Do not write 1 . Shade one box only. The correlation coefficient would be approximately +0.95 +0.70 +0.30 +0.15"
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "1-JUN18-16.png",
+    "size": [
+     738,
+     310
+    ],
+    "ms_page": 19,
+    "ms_img": "1-JUN18-16-ms.png",
+    "ms_size": [
+     703,
+     606
+    ]
+   },
+   {
+    "id": "1-JUN18-17",
+    "q": 17,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss the cognitive approach to treating depression. You may use this space to plan your answer. Extra space"
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     23
+    ],
+    "img": "1-JUN18-17.png",
+    "size": [
+     738,
+     1752
+    ],
+    "ms_page": 20,
+    "ms_img": "1-JUN18-17-ms.png",
+    "ms_size": [
+     703,
+     1856
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "AQA-7182-1-QP-JUN19.pdf",
+  "ms": "AQA-7182-1-MS-JUN19.pdf",
+  "er": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "1-JUN19-01",
+    "q": 1,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Outline two explanations of resistance to social influence."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "1-JUN19-01.png",
+    "size": [
+     738,
+     875
+    ],
+    "ms_page": 4,
+    "ms_img": "1-JUN19-01-ms.png",
+    "ms_size": [
+     703,
+     684
+    ]
+   },
+   {
+    "id": "1-JUN19-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space In 1987, a survey of 1000 young people found that 540 said they smoked cigarettes, whilst box 460 said they did not. In 2017, a similar survey of another 1000 young people found that 125 said they smoked cigarettes, whilst 875 said they did not. Calculate the ratio of smokers to non-smokers in 2017. Give your answer in simplest form. Show your workings."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-JUN19-02.png",
+    "size": [
+     738,
+     254
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN19-02-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN19-03",
+    "q": 3,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Which statistical test should be used to calculate whether there is a significant difference in reported smoking behaviour between the two surveys? Give three reasons for your answer."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-JUN19-03.png",
+    "size": [
+     738,
+     392
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN19-03-ms.png",
+    "ms_size": [
+     703,
+     686
+    ]
+   },
+   {
+    "id": "1-JUN19-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question The survey shows that fewer young people are smoking today than in 1987. Using your knowledge of social influence processes in social change, explain possible reasons for this change in behaviour."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "1-JUN19-04.png",
+    "size": [
+     738,
+     1029
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN19-04-ms.png",
+    "ms_size": [
+     703,
+     945
+    ]
+   },
+   {
+    "id": "1-JUN19-05",
+    "q": 5,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Social influence",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Extra space Discuss ethical issues in social influence research."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7
+    ],
+    "img": "1-JUN19-05.png",
+    "size": [
+     738,
+     2482
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN19-05-ms.png",
+    "ms_size": [
+     703,
+     1202
+    ]
+   },
+   {
+    "id": "1-JUN19-06",
+    "q": 6,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space Memory Answer all questions in this section. Only two answers for this question are allowed. For each answer completely fill in the circle alongside the appropriate answers. CORRECT METHOD WRONG METHODS If you want to change your answer you must cross out your original answer as shown. If you wish to return to an answer previously crossed out, ring the answer you now wish to select as shown. Which two of A , B , C , D and E are associated with the cognitive interview technique? Shade two boxes only."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "1-JUN19-06.png",
+    "size": [
+     738,
+     318
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN19-06-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN19-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A Alter the perspective B Change the speaker C Match the direction D Remove the context E Reverse the order Turn over for the next question Evaluate the cognitive interview as a way of improving the accuracy of eyewitness testimony."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "1-JUN19-07.png",
+    "size": [
+     738,
+     1159
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN19-07-ms.png",
+    "ms_size": [
+     703,
+     933
+    ]
+   },
+   {
+    "id": "1-JUN19-08",
+    "q": 8,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Memory",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Most PIN codes are 4 digits long and are easy to remember. In contrast, mobile phone box numbers are 11 digits long. Most people would not be able to remember a friend’s new mobile phone number unless they were able to say it to themselves several times without interruption. Discuss the multi-store model of memory. Refer to the information above in your answer."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     11,
+     13
+    ],
+    "img": "1-JUN19-08.png",
+    "size": [
+     738,
+     2130
+    ],
+    "ms_page": 10,
+    "ms_img": "1-JUN19-08-ms.png",
+    "ms_size": [
+     703,
+     1290
+    ]
+   },
+   {
+    "id": "1-JUN19-09",
+    "q": 9,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "You may use this space to plan your answer. Extra space Attachment Answer all questions in this section. Outline findings from research into the role of the father in attachment."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "1-JUN19-09.png",
+    "size": [
+     738,
+     651
+    ],
+    "ms_page": 12,
+    "ms_img": "1-JUN19-09-ms.png",
+    "ms_size": [
+     703,
+     779
+    ]
+   },
+   {
+    "id": "1-JUN19-10",
+    "q": 10,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Turn over for the next question Explain the economic implications of research into the role of the father in attachment. box"
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN19-10.png",
+    "size": [
+     738,
+     874
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN19-10-ms.png",
+    "ms_size": [
+     703,
+     659
+    ]
+   },
+   {
+    "id": "1-JUN19-11",
+    "q": 11,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C Attachment",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Discuss research into the influence of early attachment on childhood and/or adult relationships."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15,
+     17,
+     19
+    ],
+    "img": "1-JUN19-11.png",
+    "size": [
+     738,
+     2228
+    ],
+    "ms_page": 14,
+    "ms_img": "1-JUN19-11-ms.png",
+    "ms_size": [
+     703,
+     1388
+    ]
+   },
+   {
+    "id": "1-JUN19-12",
+    "q": 12,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "You may use this space to plan your answer. Extra space Psychopathology Answer all questions in this section. Outline two behavioural characteristics of depression."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19,
+     20
+    ],
+    "img": "1-JUN19-12.png",
+    "size": [
+     738,
+     655
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN19-12-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN19-13",
+    "q": 13,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Extra space Turn over for the next question Agoraphobia is an extreme fear of open or public spaces. It affects less than 1% of adults box in the UK. In many cases, people with agoraphobia are unable to leave their homes and may not even be able to look outside, perceiving threats everywhere. The condition is very stressful for the individual, and for their family, and may prevent sufferers from living a normal life and achieving their potential. Referring to the description above, outline three definitions of abnormality."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     21
+    ],
+    "img": "1-JUN19-13.png",
+    "size": [
+     738,
+     985
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN19-13-ms.png",
+    "ms_size": [
+     703,
+     979
+    ]
+   },
+   {
+    "id": "1-JUN19-14",
+    "q": 14,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space One explanation for phobias, including agoraphobia, is the two-process model. Outline one limitation of the two-process model."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "1-JUN19-14.png",
+    "size": [
+     738,
+     371
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN19-14-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "1-JUN19-15",
+    "q": 15,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A researcher wanted to investigate agoraphobia by studying Patient X. The researcher designed a questionnaire to find out about Patient X’s experiences. However, a colleague suggested that the researcher might do better to conduct a case study. Explain one or more reasons why it might be better to conduct a case study than a questionnaire."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "1-JUN19-15.png",
+    "size": [
+     738,
+     587
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN19-15-ms.png",
+    "ms_size": [
+     703,
+     942
+    ]
+   },
+   {
+    "id": "1-JUN19-16",
+    "q": 16,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D Psychopathology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Extra space Outline and evaluate one or more neural explanations of obsessive-compulsive disorder. box Extra space"
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22,
+     23
+    ],
+    "img": "1-JUN19-16.png",
+    "size": [
+     738,
+     2055
+    ],
+    "ms_page": 18,
+    "ms_img": "1-JUN19-16-ms.png",
+    "ms_size": [
+     703,
+     941
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
   "series": "NOV20",
   "label": "November 2020",
   "qp": "AQA-7182-1-QP-NOV20.pdf",
@@ -5906,6 +7547,2362 @@
  },
  {
   "paper": "2",
+  "series": "JUN17",
+  "label": "June 2017",
+  "qp": "AQA-7182-2-QP-JUN17.pdf",
+  "ms": "AQA-7182-2-MS-JUN17.pdf",
+  "er": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "2-JUN17-01",
+    "q": 1,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain why John’s genotype will not reveal whether he will suffer from Alzheimer’s disease."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-JUN17-01.png",
+    "size": [
+     738,
+     581
+    ],
+    "ms_page": 4,
+    "ms_img": "2-JUN17-01-ms.png",
+    "ms_size": [
+     703,
+     713
+    ]
+   },
+   {
+    "id": "2-JUN17-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Describe the structure of the personality according to the psychodynamic approach."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "2-JUN17-02.png",
+    "size": [
+     738,
+     1195
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN17-02-ms.png",
+    "ms_size": [
+     703,
+     695
+    ]
+   },
+   {
+    "id": "2-JUN17-03",
+    "q": 3,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Tatiana’s parents are concerned about her mobile phone use. She is an anxious child and has low self-esteem. Tatiana only feels good about herself when she receives messages or positive comments on social media. She feels safe when she has her phone and socially isolated without it. Tatiana’s parents worry that her dependence on her mobile phone is starting to affect her well-being and achievement at school. Outline and evaluate the humanistic approach. Refer to Tatiana’s behaviour in your answer."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "img": "2-JUN17-03.png",
+    "size": [
+     738,
+     4097
+    ],
+    "ms_page": 6,
+    "ms_img": "2-JUN17-03-ms.png",
+    "ms_size": [
+     703,
+     1183
+    ]
+   },
+   {
+    "id": "2-JUN17-04",
+    "q": 4,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "You may use this space to plan your answer. Extra space Biopsychology Answer all questions in this section. Explain the process of synaptic transmission."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "2-JUN17-04.png",
+    "size": [
+     738,
+     967
+    ],
+    "ms_page": 8,
+    "ms_img": "2-JUN17-04-ms.png",
+    "ms_size": [
+     703,
+     664
+    ]
+   },
+   {
+    "id": "2-JUN17-05",
+    "q": 5,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Lotta’s grandmother suffered a stroke to the left hemisphere, damaging Broca’s area and the motor cortex. Using your knowledge of the functions of Broca’s area and the motor cortex, describe the problems that Lotta’s grandmother is likely to experience."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "2-JUN17-05.png",
+    "size": [
+     738,
+     678
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN17-05-ms.png",
+    "ms_size": [
+     703,
+     742
+    ]
+   },
+   {
+    "id": "2-JUN17-06",
+    "q": 6,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Lotta worries that because of her grandmother’s age she will not be able to make any recovery. Using your knowledge of plasticity and functional recovery of the brain after trauma, explain why Lotta might be wrong."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "2-JUN17-06.png",
+    "size": [
+     738,
+     662
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN17-06-ms.png",
+    "ms_size": [
+     703,
+     746
+    ]
+   },
+   {
+    "id": "2-JUN17-07",
+    "q": 7,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space A researcher wants to investigate the effectiveness of physiotherapy in the recovery of stroke patients with brain damage. Carers of stroke patients will be sent questionnaires to produce quantitative data. Explain one disadvantage of obtaining quantitative data in this study."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "2-JUN17-07.png",
+    "size": [
+     738,
+     206
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN17-07-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN17-08",
+    "q": 8,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Write one question that could be used in the researcher’s questionnaire to produce quantitative data and one question that could be used in the researcher’s questionnaire to produce qualitative data."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "2-JUN17-08.png",
+    "size": [
+     738,
+     380
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN17-08-ms.png",
+    "ms_size": [
+     703,
+     670
+    ]
+   },
+   {
+    "id": "2-JUN17-09",
+    "q": 9,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Quantitative question: Qualitative question: Outline and evaluate one or more ways of studying the brain."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13
+    ],
+    "img": "2-JUN17-09.png",
+    "size": [
+     738,
+     2745
+    ],
+    "ms_page": 12,
+    "ms_img": "2-JUN17-09-ms.png",
+    "ms_size": [
+     703,
+     1255
+    ]
+   },
+   {
+    "id": "2-JUN17-10",
+    "q": 10,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Extra space Research methods Answer all questions in this section. For each multiple-choice question, completely fill in the circle alongside the appropriate answer. CORRECT METHOD WRONG METHODS If you want to change your answer you must cross out your original answer as shown. If you wish to return to an answer previously crossed out, ring the answer you now wish to select as shown. A psychologist wanted to test whether listening to music improves running performance. The psychologist conducted a study using 10 volunteers from a local gym. The psychologist used a repeated measures design. Half of the participants were assigned to condition A (without music) and half to condition B (with music). All participants were asked to run 400 metres as fast as they could on a treadmill in the psychology department. All participants were given standardised instructions. All participants wore headphones in both conditions. The psychologist recorded their running times in seconds. The participants returned to the psychology department the following week and repeated the test in the other condition. Identify the type of experiment used in this study. Shade one box only. A Laboratory B Natural C Quasi D Research"
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13,
+     14
+    ],
+    "img": "2-JUN17-10.png",
+    "size": [
+     738,
+     303
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN17-10-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN17-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify the operationalised dependent variable in this study."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN17-11.png",
+    "size": [
+     738,
+     451
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN17-11-ms.png",
+    "ms_size": [
+     703,
+     600
+    ]
+   },
+   {
+    "id": "2-JUN17-12",
+    "q": 12,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "The results of the study are given in Table 1 below. Table 1 Mean number of seconds taken to complete the 400m run and the standard deviation for both conditions Condition A Condition B (without music) (with music) Mean 400m time (s) 123 117 Standard deviation 9.97 14.5 Explain why a histogram would not be an appropriate way of displaying the means shown in Table 1 ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "2-JUN17-12.png",
+    "size": [
+     738,
+     548
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN17-12-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN17-13",
+    "q": 13,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Name a more appropriate graph to display the means shown in Table 1 . Suggest appropriate X (horizontal) and Y (vertical) axis labels for your graph choice."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-JUN17-13.png",
+    "size": [
+     738,
+     323
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN17-13-ms.png",
+    "ms_size": [
+     703,
+     647
+    ]
+   },
+   {
+    "id": "2-JUN17-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Name of graph: X axis label: Y axis label: What do the mean and standard deviation values in Table 1 suggest about the participants’ performances with and without music? Justify your answer."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15,
+     16
+    ],
+    "img": "2-JUN17-14.png",
+    "size": [
+     738,
+     620
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN17-14-ms.png",
+    "ms_size": [
+     703,
+     645
+    ]
+   },
+   {
+    "id": "2-JUN17-15",
+    "q": 15,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Calculate the percentage decrease in the mean time it took participants to run 400 metres when listening to music. Show your workings. Give your answer to three significant figures."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16,
+     17
+    ],
+    "img": "2-JUN17-15.png",
+    "size": [
+     738,
+     602
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN17-15-ms.png",
+    "ms_size": [
+     703,
+     477
+    ]
+   },
+   {
+    "id": "2-JUN17-16",
+    "q": 16,
+    "marks": 5,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "Extra space The researcher used a directional hypothesis and analysed the data using a related t-test. The calculated value of t where degrees of freedom (df) = 9 was 1.4377. He decided to use the 5% level of significance. Table 2 Table of critical values of t Level of significance for 0.05 0.025 a one-tailed test Level of significance for 0.10 0.05 a two-tailed test df = 1 6.314 12.706 2 2.920 4.303 3 2.353 3.182 4 2.132 2.776 5 2.015 2.571 6 1.943 2.447 7 1.895 2.365 8 1.860 2.306 9 1.833 2.262 10 1.812 2.228 Calculated value of t must be equal to or greater than the critical value in this table for significance to be shown. Give three reasons why the researcher used a related t-test in this study and, using Table 2 , explain whether or not the results are significant."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17,
+     18
+    ],
+    "img": "2-JUN17-16.png",
+    "size": [
+     738,
+     1041
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN17-16-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN17-17",
+    "q": 17,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "What is meant by a Type II error? Explain why psychologists normally use the 5% level of significance in their research."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "2-JUN17-17.png",
+    "size": [
+     738,
+     523
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN17-17-ms.png",
+    "ms_size": [
+     703,
+     895
+    ]
+   },
+   {
+    "id": "2-JUN17-18",
+    "q": 18,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Identify one extraneous variable that could have affected the results of this study. Suggest why it would have been important to control this extraneous variable and how it could have been controlled in this study."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "2-JUN17-18.png",
+    "size": [
+     738,
+     603
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN17-18-ms.png",
+    "ms_size": [
+     703,
+     411
+    ]
+   },
+   {
+    "id": "2-JUN17-19",
+    "q": 19,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Extra space The report was submitted for peer review and a number of recommendations were advised. Describe the process and purposes of peer review."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19,
+     20
+    ],
+    "img": "2-JUN17-19.png",
+    "size": [
+     738,
+     1025
+    ],
+    "ms_page": 20,
+    "ms_img": "2-JUN17-19-ms.png",
+    "ms_size": [
+     703,
+     784
+    ]
+   },
+   {
+    "id": "2-JUN17-20",
+    "q": 20,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space People’s perception of how they spend their time at the gym is often not very accurate. Some spend more time chatting than on the treadmill. A psychologist decides to observe the actual behaviour of an opportunity sample of gym users at a local gym. Explain why it is more appropriate for the psychologist to use an observation than a questionnaire in this case."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     21
+    ],
+    "img": "2-JUN17-20.png",
+    "size": [
+     738,
+     509
+    ],
+    "ms_page": 21,
+    "ms_img": "2-JUN17-20-ms.png",
+    "ms_size": [
+     703,
+     367
+    ]
+   },
+   {
+    "id": "2-JUN17-21",
+    "q": 21,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Extra space Design an observational study to investigate how people spend their time at the gym. In your answer you will be awarded credit for providing appropriate details of: • type of observation with justification • operationalised behavioural categories • use of time and/or event sampling with justification • how reliability of data collection could be assessed. You may use this space to plan your answer. Extra space"
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "img": "2-JUN17-21.png",
+    "size": [
+     738,
+     3787
+    ],
+    "ms_page": 22,
+    "ms_img": "2-JUN17-21-ms.png",
+    "ms_size": [
+     703,
+     1942
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "AQA-7182-2-QP-JUN18.pdf",
+  "ms": "AQA-7182-2-MS-JUN18.pdf",
+  "er": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "2-JUN18-01",
+    "q": 1,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Which of the following statements about the cognitive approach is FALSE ? Shade one box only. A Inferences about internal mental processes are made on the basis of behaviour. B Internal mental processes are studied scientifically. C Mental processes are studied directly by making inferences. D Theoretical and computer models are used to help explain mental processes."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "2-JUN18-01.png",
+    "size": [
+     738,
+     322
+    ],
+    "ms_page": 4,
+    "ms_img": "2-JUN18-01-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "We use schema when we process information from the world around us. Explain one reason why using schema might be useful when processing information from the world around us, and explain one reason why using schema might not be useful when processing information from the world around us."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-JUN18-02.png",
+    "size": [
+     738,
+     713
+    ],
+    "ms_page": 4,
+    "ms_img": "2-JUN18-02-ms.png",
+    "ms_size": [
+     703,
+     979
+    ]
+   },
+   {
+    "id": "2-JUN18-03",
+    "q": 3,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Jed was given a detention meaning that he would miss the football match after school. Jed felt extremely angry. Later that day, Jed was called in to the Head of Year’s office for kicking his locker at break time. Identify and explain the defence mechanism Jed was displaying."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "2-JUN18-03.png",
+    "size": [
+     738,
+     437
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN18-03-ms.png",
+    "ms_size": [
+     703,
+     459
+    ]
+   },
+   {
+    "id": "2-JUN18-04",
+    "q": 4,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Turn over for the next question Outline the behaviourist approach. Compare the behaviourist approach with the biological box approach."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     6,
+     8
+    ],
+    "img": "2-JUN18-04.png",
+    "size": [
+     738,
+     2246
+    ],
+    "ms_page": 6,
+    "ms_img": "2-JUN18-04-ms.png",
+    "ms_size": [
+     703,
+     992
+    ]
+   },
+   {
+    "id": "2-JUN18-05",
+    "q": 5,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "You may use this space to plan your answer. Extra space Biopsychology Answer all questions in this section. Give one difference between the autonomic nervous system and the somatic nervous system."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "2-JUN18-05.png",
+    "size": [
+     738,
+     117
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN18-05-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-06",
+    "q": 6,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Name the types of neurons labelled A , B and C on Figure 1 below. Write your answers in the boxes provided."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "2-JUN18-06.png",
+    "size": [
+     738,
+     694
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN18-06-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-07",
+    "q": 7,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 1 Information can only travel in one direction at a synapse. Explain why neurons can only transmit information in one direction at a synapse."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "2-JUN18-07.png",
+    "size": [
+     738,
+     404
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN18-07-ms.png",
+    "ms_size": [
+     703,
+     894
+    ]
+   },
+   {
+    "id": "2-JUN18-08",
+    "q": 8,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space The fight or flight response enabled our ancestors to survive but can be less helpful in response to more modern stressors. Explain how the body responds during fight or flight and why this could be unhelpful in a driving test situation."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "2-JUN18-08.png",
+    "size": [
+     738,
+     607
+    ],
+    "ms_page": 8,
+    "ms_img": "2-JUN18-08-ms.png",
+    "ms_size": [
+     703,
+     662
+    ]
+   },
+   {
+    "id": "2-JUN18-09",
+    "q": 9,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Extra space Julia complains that her baby is sleeping all day and keeping her awake all night. Using your knowledge of research into exogenous zeitgebers, discuss what Julia could do to encourage her baby to sleep more at night."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12
+    ],
+    "img": "2-JUN18-09.png",
+    "size": [
+     738,
+     2427
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN18-09-ms.png",
+    "ms_size": [
+     703,
+     992
+    ]
+   },
+   {
+    "id": "2-JUN18-10",
+    "q": 10,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Julia decided to record how many hours her baby slept for in the day and in the night for box one week. Table 1 The number of hours slept in the day and the number of hours slept in the night over one week Monday Tuesday Wednesday Thursday Friday Saturday Sunday Number of hours 8.5 9.0 7.0 9.5 10.5 6.5 8.5 slept in the day Number of hours 9.0 8.0 8.5 7.0 7.5 10.5 8.0 slept in the night Calculate the mean number of hours slept in the night. Show your workings. Give your answer to two significant figures."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-JUN18-10.png",
+    "size": [
+     738,
+     328
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN18-10-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain one reason why the mean is the most appropriate measure of central tendency for this set of data."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "2-JUN18-11.png",
+    "size": [
+     738,
+     881
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN18-11-ms.png",
+    "ms_size": [
+     703,
+     787
+    ]
+   },
+   {
+    "id": "2-JUN18-12",
+    "q": 12,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Research methods Answer all questions in this section. A psychologist was reading an article about typical dream themes in adults. Figure 2 shows the main dream themes identified in the article. Figure 2 Main dream themes Using Figure 2 , estimate the percentage of dreams that were reported to be about being chased. Shade one box only. A 4% B 12% C 27% D 42% Turn over for the next question The psychologist was interested in finding out whether dream themes differed between box males and females, particularly in terms of social interaction. She decided to conduct a pilot study. Twenty undergraduate students (8 male and 12 female) volunteered for the study. For a six-week period the students were interviewed at 9 am each morning when they arrived at university. Interviewers, who did not know the purpose of the study, carried out and recorded the dream interviews."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13,
+     14
+    ],
+    "img": "2-JUN18-12.png",
+    "size": [
+     738,
+     424
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN18-12-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-13",
+    "q": 13,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "What is meant by a pilot study? Explain one possible reason why the psychologist decided to conduct a pilot study for this investigation."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN18-13.png",
+    "size": [
+     738,
+     415
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN18-13-ms.png",
+    "ms_size": [
+     703,
+     783
+    ]
+   },
+   {
+    "id": "2-JUN18-14",
+    "q": 14,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space The interviews produced qualitative data. What is meant by qualitative data? Give one strength of collecting qualitative data in this study."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN18-14.png",
+    "size": [
+     738,
+     423
+    ],
+    "ms_page": 12,
+    "ms_img": "2-JUN18-14-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-15",
+    "q": 15,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space What are investigator effects? Suggest one way in which they could have been minimised box during the dream interviews."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-JUN18-15.png",
+    "size": [
+     738,
+     378
+    ],
+    "ms_page": 12,
+    "ms_img": "2-JUN18-15-ms.png",
+    "ms_size": [
+     703,
+     992
+    ]
+   },
+   {
+    "id": "2-JUN18-16",
+    "q": 16,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Another researcher, who did not know the purpose of the study, carried out a content analysis of the interview data. Explain how this content analysis could have been conducted."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-JUN18-16.png",
+    "size": [
+     738,
+     534
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN18-16-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-17",
+    "q": 17,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Turn over for the next question The psychologist wanted to assess the reliability of the content analysis. Explain how the reliability of the content analysis could be assessed."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN18-17.png",
+    "size": [
+     738,
+     707
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN18-17-ms.png",
+    "ms_size": [
+     703,
+     696
+    ]
+   },
+   {
+    "id": "2-JUN18-18",
+    "q": 18,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space When comparing the data for males and females, the psychologist found that there was a difference in the proportion of friendly and aggressive social interactions. This is shown in Table 2 . Table 2 Percentage of friendly and aggressive social interactions in dreams reported by males and females Males Females Friendly 40% 56% Aggressive 60% 44% A total of 375 dreams reported by males included social interaction. Use the data in Table 2 to calculate how many of these dreams reported by males were classified as aggressive. Show your workings."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN18-18.png",
+    "size": [
+     738,
+     288
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN18-18-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-19",
+    "q": 19,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Draw a suitable graphical display to represent the data in Table 2 . Label your graph box appropriately."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17,
+     18
+    ],
+    "img": "2-JUN18-19.png",
+    "size": [
+     738,
+     975
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN18-19-ms.png",
+    "ms_size": [
+     703,
+     861
+    ]
+   },
+   {
+    "id": "2-JUN18-20",
+    "q": 20,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Title Turn over for the next question The psychologist decided to conduct an experiment to investigate the effect of watching box horror films before going to bed. A volunteer sample of 50 university students consented to take part in the experiment. The 50 students were randomly split into two groups. Group 1 watched a horror film before going to bed each night for the first week then a romantic comedy before going to bed each night for the second week. Group 2 watched the romantic comedy in the first week and the horror film in the second week. When the students woke up each morning, each student received a text message that asked if they had had a nightmare during the night. They could respond ‘yes’ or ‘no’. Write a brief consent form that would have been suitable for use in this experiment. The consent form should: • include some detail of what participants might expect to happen • refer to ethical issues • be in an appropriate format/style."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "2-JUN18-20.png",
+    "size": [
+     738,
+     747
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN18-20-ms.png",
+    "ms_size": [
+     703,
+     992
+    ]
+   },
+   {
+    "id": "2-JUN18-21",
+    "q": 21,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space The psychologist proposed a directional hypothesis. Write a directional hypothesis for this experiment."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "2-JUN18-21.png",
+    "size": [
+     738,
+     326
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN18-21-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-22",
+    "q": 22,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "The psychologist used a repeated measures design in this experiment. Explain why it was important to use a repeated measures design in this case."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "2-JUN18-22.png",
+    "size": [
+     738,
+     253
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN18-22-ms.png",
+    "ms_size": [
+     703,
+     784
+    ]
+   },
+   {
+    "id": "2-JUN18-23",
+    "q": 23,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "The psychologist used counterbalancing in this experiment. Explain why it was appropriate to use counterbalancing in this experiment."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "2-JUN18-23.png",
+    "size": [
+     738,
+     254
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN18-23-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-24",
+    "q": 24,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Turn over for the next question Explain how the psychologist could have randomly split the sample of 50 students into the box two groups."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "2-JUN18-24.png",
+    "size": [
+     738,
+     530
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN18-24-ms.png",
+    "ms_size": [
+     703,
+     688
+    ]
+   },
+   {
+    "id": "2-JUN18-25",
+    "q": 25,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "The psychologist collated the responses of all the participants over the two-week period and calculated the mean and standard deviation for each condition. Table 3 Mean number of nightmares reported and the standard deviation for each condition Mean number of nightmares in Standard deviation 7 days Horror films 2.18 1.48 Romantic comedies 0.30 0.61 What do the mean and standard deviation values in Table 3 suggest about the effect of the type of film watched on the occurrence of nightmares? Justify your answer."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "2-JUN18-25.png",
+    "size": [
+     738,
+     485
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN18-25-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN18-26",
+    "q": 26,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space The psychologist found that the difference in the number of nightmares reported in the two conditions was significant at p<0.05. Explain what is meant by ‘significant at p<0.05’ in the context of this experiment."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "2-JUN18-26.png",
+    "size": [
+     738,
+     312
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN18-26-ms.png",
+    "ms_size": [
+     703,
+     899
+    ]
+   },
+   {
+    "id": "2-JUN18-27",
+    "q": 27,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space The psychologist was concerned about the validity of the experiment. Suggest one possible modification to the design of the experiment and explain how this might improve validity. Extra space"
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "2-JUN18-27.png",
+    "size": [
+     738,
+     422
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN18-27-ms.png",
+    "ms_size": [
+     703,
+     1954
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "AQA-7182-2-QP-JUN19.pdf",
+  "ms": "AQA-7182-2-MS-JUN19.pdf",
+  "er": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "2-JUN19-01",
+    "q": 1,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "According to the biological approach, which of the following statements is TRUE ? Shade one circle only. A Environment may influence the expression of the genotype. B Genotype is just the expression of the environment. C Outside influences cannot affect the expression of the genotype. D Phenotype is only the expression of the genotype."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "2-JUN19-01.png",
+    "size": [
+     738,
+     283
+    ],
+    "ms_page": 4,
+    "ms_img": "2-JUN19-01-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-02",
+    "q": 2,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "According to operant conditioning, which of the following statements is TRUE ? Shade one circle only. A Negative reinforcement and positive reinforcement decrease the likelihood that a behaviour will be repeated. B Negative reinforcement and positive reinforcement increase the likelihood that a behaviour will be repeated. C Negative reinforcement and punishment decrease the likelihood that a behaviour will be repeated. D Negative reinforcement and punishment increase the likelihood that a behaviour will be repeated."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "2-JUN19-02.png",
+    "size": [
+     738,
+     326
+    ],
+    "ms_page": 4,
+    "ms_img": "2-JUN19-02-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly describe one role of the unconscious according to the psychodynamic approach. box"
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "2-JUN19-03.png",
+    "size": [
+     738,
+     429
+    ],
+    "ms_page": 4,
+    "ms_img": "2-JUN19-03-ms.png",
+    "ms_size": [
+     703,
+     893
+    ]
+   },
+   {
+    "id": "2-JUN19-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A television advert for a new cleaning spray, called ‘Tiger’, shows an England rugby player vigorously scrubbing a stain on the carpet. The rugby player gets exhausted and gives up. A small boy says, ‘Only Tiger power will get that out’ and hands the rugby player a bottle of Tiger. The rugby player draws tiger stripes on his own face, roars and the little boy laughs. The rugby player easily wipes the stain from the carpet using Tiger. The boy claps and the advert ends with the text, ‘Anyone can battle stains with a Tiger on their side.’ Explain how the Tiger advert might influence viewers’ mediational processes."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "2-JUN19-04.png",
+    "size": [
+     738,
+     530
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN19-04-ms.png",
+    "ms_size": [
+     703,
+     928
+    ]
+   },
+   {
+    "id": "2-JUN19-05",
+    "q": 5,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "The company paid the rugby player a lot of money to be in the advert. Use your knowledge of social learning theory to explain why the company wanted to use a famous rugby player in the advert."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN19-05.png",
+    "size": [
+     738,
+     562
+    ],
+    "ms_page": 6,
+    "ms_img": "2-JUN19-05-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-06",
+    "q": 6,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "There was an overall increase in sales of Tiger following the advertisement campaign. Interestingly, the increase in sales was greater for male customers than for female customers. See Table 1 below. Table 1 Sales figures before and after the Tiger advert Females Males Before the advert 3882 2522 After the advert 3395 4688 Calculate the percentage increase in sales of Tiger to male customers. Give your answer to two significant figures. Show your workings."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN19-06.png",
+    "size": [
+     738,
+     384
+    ],
+    "ms_page": 6,
+    "ms_img": "2-JUN19-06-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-07",
+    "q": 7,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Using your knowledge of social learning theory, suggest how the advert could be modified box to increase the sales of Tiger to female customers."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-JUN19-07.png",
+    "size": [
+     738,
+     114
+    ],
+    "ms_page": 6,
+    "ms_img": "2-JUN19-07-ms.png",
+    "ms_size": [
+     703,
+     940
+    ]
+   },
+   {
+    "id": "2-JUN19-08",
+    "q": 8,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Approaches in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate Wundt’s role in the emergence of psychology as a science."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7
+    ],
+    "img": "2-JUN19-08.png",
+    "size": [
+     738,
+     2052
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN19-08-ms.png",
+    "ms_size": [
+     703,
+     1182
+    ]
+   },
+   {
+    "id": "2-JUN19-09",
+    "q": 9,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Extra space Biopsychology Answer all questions in this section. Which method of studying the brain would most accurately identify specific brain areas activated during a cognitive task? Shade one circle only. A Electroencephalogram (EEGs) B Event-related potentials (ERPs) C Functional magnetic resonance imaging (fMRI) D Post-mortem examinations Turn over for the next question"
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "2-JUN19-09.png",
+    "size": [
+     738,
+     301
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN19-09-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-10",
+    "q": 10,
+    "marks": 3,
+    "essay": false,
+    "stem": "Figure 1 shows three different types of neuron. Use the letters from Figure 1 to box answer the following questions. Figure 1 Types of neuron",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": 1,
+      "marks": 1,
+      "text": "Which neuron is only found in the brain/visual system/spinal cord?"
+     },
+     {
+      "part": 2,
+      "marks": 1,
+      "text": "A B C Which neuron carries nerve impulses from the brain/spinal cord to muscles/glands?"
+     },
+     {
+      "part": 3,
+      "marks": 1,
+      "text": "A B C Which neuron carries nerve impulses between neurons?"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "2-JUN19-10.png",
+    "size": [
+     738,
+     1143
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN19-10-ms.png",
+    "ms_size": [
+     703,
+     718
+    ]
+   },
+   {
+    "id": "2-JUN19-11",
+    "q": 11,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A B C The adrenal gland is part of the endocrine system that produces adrenaline to help the body prepare for the fight or flight response. Using an example of a gland and hormone, outline the function of the endocrine system. Do not use the adrenal gland/adrenaline as your example."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "2-JUN19-11.png",
+    "size": [
+     738,
+     675
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN19-11-ms.png",
+    "ms_size": [
+     703,
+     765
+    ]
+   },
+   {
+    "id": "2-JUN19-12",
+    "q": 12,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Biopsychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Extra space Turn over for the next question Kieran completes a quiz in his magazine and announces that he is ‘left brained’. “That’s just silly”, Sam says. “You cannot just be ‘left brained’, the whole brain works together to carry out functions.” “It’s not silly!” Kieran replies. “It says here that the left brain is responsible for speech and language.” Discuss research into localisation of function in the brain and/or hemispheric lateralisation. Refer to Kieran and Sam’s discussion in your answer."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     12,
+     14
+    ],
+    "img": "2-JUN19-12.png",
+    "size": [
+     738,
+     2133
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN19-12-ms.png",
+    "ms_size": [
+     703,
+     1574
+    ]
+   },
+   {
+    "id": "2-JUN19-13",
+    "q": 13,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "You may use this space to plan your answer. Extra space Research methods Answer all questions in this section. Which of the following does reliability refer to? Shade one circle only. A The accuracy of the data B The consistency of the data C The levels of the data D The validity of the data"
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN19-13.png",
+    "size": [
+     738,
+     276
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN19-13-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-14",
+    "q": 14,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Which of the following is not a role of peer review in the scientific process? Shade one circle only. A To determine whether to award research funding B To ensure only significant results are published C To make sure research has high validity and reliability D To retain the integrity of psychological research"
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN19-14.png",
+    "size": [
+     738,
+     277
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN19-14-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-15",
+    "q": 15,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Give one reason why it is important for scientific reports to include a referencing section? It was recently reported in a newspaper that time spent playing team sports increases box happiness levels. A researcher was keen to find out whether this was due to participating in a team activity or due to participating in physical activity, as he could not find any published research on this. The researcher used a matched-pairs design. He went into the student café and selected the first 20 students he met. Each student was assigned to one of two groups. Participants in Group A were requested to carry out 3 hours of team sports per week. Participants in Group B were requested to carry out 3 hours of exercise independently in a gym each week. All participants were told not to take part in any other type of exercise for the 4-week duration of the study. All participants completed a happiness questionnaire at the start and end of the study. The researcher then calculated the improvement in happiness score for each participant."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "2-JUN19-15.png",
+    "size": [
+     738,
+     515
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN19-15-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-16",
+    "q": 16,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Which of the following is correct? Shade one circle only. A Groups A and B are conditions of the dependent variable and happiness is the independent variable. B Groups A and B are conditions of the independent variable and happiness is the dependent variable. C Groups A and B are the controls and happiness is the experimental condition. D Groups A and B are the experimental conditions and happiness is the control."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-JUN19-16.png",
+    "size": [
+     738,
+     285
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN19-16-ms.png",
+    "ms_size": [
+     703,
+     842
+    ]
+   },
+   {
+    "id": "2-JUN19-17",
+    "q": 17,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Would a directional or non-directional hypothesis be more suitable for the researcher to use? Explain your answer."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-JUN19-17.png",
+    "size": [
+     738,
+     404
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN19-17-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-18",
+    "q": 18,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Write a suitable hypothesis for this experiment."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN19-18.png",
+    "size": [
+     738,
+     393
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN19-18-ms.png",
+    "ms_size": [
+     703,
+     753
+    ]
+   },
+   {
+    "id": "2-JUN19-19",
+    "q": 19,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Extra space Identify the type of sampling method used in this experiment. Explain one limitation of using this sampling method in this study."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN19-19.png",
+    "size": [
+     738,
+     448
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN19-19-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-20",
+    "q": 20,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Identify one variable on which participants should be matched in this matched-pairs box design. Explain how the researcher could assign matched participants to either Group A or Group B ."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "2-JUN19-20.png",
+    "size": [
+     738,
+     543
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN19-20-ms.png",
+    "ms_size": [
+     703,
+     835
+    ]
+   },
+   {
+    "id": "2-JUN19-21",
+    "q": 21,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space Explain one strength of using a matched-pairs design rather than a repeated-measures design."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17,
+     18
+    ],
+    "img": "2-JUN19-21.png",
+    "size": [
+     738,
+     1016
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN19-21-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-22",
+    "q": 22,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Extra space Turn over for the next question The results of the study are given in Table 2 , below. Table 2 Improvement in happiness scores Team sports Independent sport Group A Group B Pair 1 0 2 Pair 2 14 8 Pair 3 4 4 Pair 4 –1 1 Pair 5 3 3 Pair 6 12 5 Pair 7 8 7 Pair 8 15 8 Pair 9 7 8 Pair 10 3 2 The researcher decided to use the Sign Test to see whether there was a significant difference in the improvement in the scores between the two groups at the 5% level of significance. Calculate the value of S in this study. Show your workings."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "2-JUN19-22.png",
+    "size": [
+     738,
+     770
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN19-22-ms.png",
+    "ms_size": [
+     703,
+     942
+    ]
+   },
+   {
+    "id": "2-JUN19-23",
+    "q": 23,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Table 3 Table of critical values of the sign test (S) Level of significance for a two-tailed test N 0.10 0.05 0.01 7 0 0 8 1 0 0 9 1 1 0 10 1 1 0 11 2 1 0 12 2 2 1 Significance is shown if the calculated value of S is equal to or less than the critical value. Explain whether or not there was a significant difference in the improvement in the scores between the two groups. Use your answer to Question 22 and Table 3 ."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19,
+     20
+    ],
+    "img": "2-JUN19-23.png",
+    "size": [
+     738,
+     339
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN19-23-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-24",
+    "q": 24,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for the next question The validity of the data was questioned when the researcher presented his results. The box researcher explained that he chose to use the happiness questionnaire because it had high concurrent validity. Explain what it means for a test to have high concurrent validity."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "2-JUN19-24.png",
+    "size": [
+     738,
+     282
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN19-24-ms.png",
+    "ms_size": [
+     703,
+     669
+    ]
+   },
+   {
+    "id": "2-JUN19-25",
+    "q": 25,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space The questionnaire had high concurrent validity. Validity was still a concern because the researcher knew which participants were in each experimental group. Explain how this could have affected the validity of the study."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "2-JUN19-25.png",
+    "size": [
+     738,
+     637
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN19-25-ms.png",
+    "ms_size": [
+     703,
+     695
+    ]
+   },
+   {
+    "id": "2-JUN19-26",
+    "q": 26,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space Using your answer to Question 25 , suggest one way in which the researcher could box modify the study to improve the internal validity of the study? Justify your answer."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "2-JUN19-26.png",
+    "size": [
+     738,
+     624
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN19-26-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "2-JUN19-27",
+    "q": 27,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Extra space A psychology teacher read the researcher’s study on sport and happiness. She considered whether setting group tasks could improve her students’ level of happiness. She decided to conduct an independent groups experiment with 30 students taking A-level Psychology using the same happiness questionnaire. Suggest an appropriate statistical test the psychology teacher could use to analyse the data. Justify your choice of test."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "2-JUN19-27.png",
+    "size": [
+     738,
+     384
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN19-27-ms.png",
+    "ms_size": [
+     703,
+     973
+    ]
+   },
+   {
+    "id": "2-JUN19-28",
+    "q": 28,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "C Research methods",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Design an independent groups experiment that the psychology teacher could conduct. box In your answer you should provide details of: • the aim of the experiment • identification and manipulation of variables including details of the task • controls to minimise the effects of extraneous variables • data handling and analysis – use of descriptive statistics and/or data presentation. Justify your design choices. You may use this space to plan your answer. Extra space"
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22,
+     24
+    ],
+    "img": "2-JUN19-28.png",
+    "size": [
+     738,
+     1839
+    ],
+    "ms_page": 20,
+    "ms_img": "2-JUN19-28-ms.png",
+    "ms_size": [
+     703,
+     925
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
   "series": "NOV20",
   "label": "November 2020",
   "qp": "AQA-7182-2-QP-NOV20.pdf",
@@ -10181,7 +14178,7 @@
   "qp": "AQA-7182-3-QP-SPEC.pdf",
   "ms": "AQA-7182-3-MS-SPEC.pdf",
   "er": null,
-  "total": 239,
+  "total": 240,
   "items": [
    {
     "id": "3-SPEC-01",
@@ -10608,7 +14605,7 @@
    {
     "id": "3-SPEC-14",
     "q": 14,
-    "marks": 1,
+    "marks": 2,
     "essay": false,
     "stem": "",
     "section": "B continues on the next page",
@@ -10616,7 +14613,7 @@
     "subs": [
      {
       "part": null,
-      "marks": 1,
+      "marks": 2,
       "text": ". What sort of distribution does your graph show? 2 Explain one limitation of a self-report technique"
      }
     ],
@@ -12790,6 +16787,3721 @@
     "ms_size": [
      703,
      2538
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "3",
+  "series": "JUN17",
+  "label": "June 2017",
+  "qp": "AQA-7182-3-QP-JUN17.pdf",
+  "ms": "AQA-7182-3-MS-JUN17.pdf",
+  "er": null,
+  "total": 240,
+  "items": [
+   {
+    "id": "3-JUN17-01",
+    "q": 1,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Which of the following best describes a reductionist approach in psychology? Write A , B , C , or D in your answer book. A Explaining behaviour in a complicated way in terms of complex mechanisms. B Explaining behaviour in a simple way in terms of basic units. C Explaining behaviour in one way and ignoring all other explanations. D Explaining behaviour in several different ways at the same time."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN17-01.png",
+    "size": [
+     738,
+     246
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN17-01-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-02",
+    "q": 2,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Which of the following best describes an idiographic approach in psychology? Write A , B , C , or D in your answer book. A Studying individuals in order to establish general laws of behaviour. B Studying individuals without intending to establish general laws of behaviour. C Studying large samples in order to establish general laws of behaviour. D Studying large samples without intending to establish general laws of behaviour. A psychologist asked men aged 25 to 35 years to keep a diary record of how many miles they walked in a week. The psychologist also asked each man to climb a flight of stairs, then took each man’s heart rate. For each man, the number of miles walked in the week was correlated with heart rate after climbing stairs. The findings showed a significant negative correlation. A national newspaper reported the findings under the headline ‘Everyone should walk for a healthy heart’."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN17-02.png",
+    "size": [
+     738,
+     427
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN17-02-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain how the newspaper headline might be an example of beta bias."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN17-03.png",
+    "size": [
+     738,
+     58
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN17-03-ms.png",
+    "ms_size": [
+     703,
+     714
+    ]
+   },
+   {
+    "id": "3-JUN17-04",
+    "q": 4,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Briefly suggest one way in which psychologists might address the problem of beta bias in their research."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "3-JUN17-04.png",
+    "size": [
+     738,
+     121
+    ],
+    "ms_page": 6,
+    "ms_img": "3-JUN17-04-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-05",
+    "q": 5,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Explain one problem with the method used to determine the number of miles walked in the week. Suggest an alternative measure that would overcome this problem."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN17-05.png",
+    "size": [
+     738,
+     98
+    ],
+    "ms_page": 6,
+    "ms_img": "3-JUN17-05-ms.png",
+    "ms_size": [
+     703,
+     799
+    ]
+   },
+   {
+    "id": "3-JUN17-06",
+    "q": 6,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Dancho is a talented and famous musician. He was taught to play the piano by his father who was a concert pianist. From the age of four years Dancho attended a specialist music school where he spent many hours each day practising the piano. In a recent TV interview Dancho said, ‘My earliest memories are of notes and melodies, so music is a part of me. To hear the applause in the concert hall is what I live for. Even if I wanted to stop playing, I could not.’ Discuss two or more types of determinism. Refer to the case of Dancho as part of your discussion."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "3-JUN17-06.png",
+    "size": [
+     738,
+     531
+    ],
+    "ms_page": 7,
+    "ms_img": "3-JUN17-06-ms.png",
+    "ms_size": [
+     703,
+     1450
+    ]
+   },
+   {
+    "id": "3-JUN17-07",
+    "q": 7,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for Section B Relationships or Gender or Cognition and development Choose one topic from Section B . Answer all questions on the topic you choose. Which two of A , B , C , D and E are important factors in attraction according to the filter theory of attraction? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN17-07.png",
+    "size": [
+     738,
+     289
+    ],
+    "ms_page": 9,
+    "ms_img": "3-JUN17-07-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-08",
+    "q": 8,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "A Personal compliments B Profit and loss C Self-disclosure D Similarity in attitude E Social demography In 1992, a book about human relationships was published in London. The book was written by Steve Duck from the University of Iowa. The title was ‘Human Relationships’. The book was published by Sage. A researcher needs to modify the above information to include Duck’s book in the references section of a scientific report. Write the full reference for this book as it should appear in the reference section of the researcher’s report."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN17-08.png",
+    "size": [
+     738,
+     213
+    ],
+    "ms_page": 9,
+    "ms_img": "3-JUN17-08-ms.png",
+    "ms_size": [
+     703,
+     644
+    ]
+   },
+   {
+    "id": "3-JUN17-09",
+    "q": 9,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Barbara and Jamima are both having relationship difficulties with their respective partners. Barbara says, ‘I’m really fed up and I wish the relationship was over. But I can’t tell him, because he thinks everything is fine.’ Jamima says, ‘We are getting through it slowly. We’ve told the children what’s going to happen to them and sorted out the money side. My mum was upset but she’s OK about it now. Friends take sides of course.’ Referring to Barbara’s and Jamima’s comments, outline two phases of relationship breakdown proposed by Duck."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "3-JUN17-09.png",
+    "size": [
+     738,
+     313
+    ],
+    "ms_page": 10,
+    "ms_img": "3-JUN17-09-ms.png",
+    "ms_size": [
+     703,
+     637
+    ]
+   },
+   {
+    "id": "3-JUN17-10",
+    "q": 10,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss what psychological research has told us about virtual relationships in social media."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN17-10.png",
+    "size": [
+     738,
+     171
+    ],
+    "ms_page": 11,
+    "ms_img": "3-JUN17-10-ms.png",
+    "ms_size": [
+     703,
+     1416
+    ]
+   },
+   {
+    "id": "3-JUN17-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "According to psychoanalytic theory, which two of A , B , C , D and E have a very important role in gender development? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN17-11.png",
+    "size": [
+     738,
+     305
+    ],
+    "ms_page": 13,
+    "ms_img": "3-JUN17-11-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-12",
+    "q": 12,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "A Identification B Imitation C Initiation D Internalisation E Interpretation In 1993, a book about gender was published in New Haven. The book was written by Sandra L Bem from Cornell University. The title was ‘The lenses of gender: transforming the debate on sexual inequality’. The book was published by Yale University Press. A researcher needs to modify the above information to include Bem’s book in the references section of a scientific report. Write the full reference for this book as it should appear in the reference section of the researcher’s report."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "3-JUN17-12.png",
+    "size": [
+     738,
+     328
+    ],
+    "ms_page": 13,
+    "ms_img": "3-JUN17-12-ms.png",
+    "ms_size": [
+     703,
+     662
+    ]
+   },
+   {
+    "id": "3-JUN17-13",
+    "q": 13,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender continues on the next page",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Two mothers are talking about their respective children Ben and Dido. One of the children has Turner’s syndrome and the other has Klinefelter’s syndrome. Ben’s mum says, ‘He had problems at school, and there were physical differences too.’ Dido’s mum says, ‘She did better at schoolwork in some ways than other children. But physically, there will always be noticeable differences.’ Referring to the comments about Ben and Dido, outline Turner’s syndrome and Klinefelter’s syndrome."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN17-13.png",
+    "size": [
+     738,
+     248
+    ],
+    "ms_page": 14,
+    "ms_img": "3-JUN17-13-ms.png",
+    "ms_size": [
+     703,
+     739
+    ]
+   },
+   {
+    "id": "3-JUN17-14",
+    "q": 14,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender continues on the next page",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss what psychological research has told us about atypical gender development."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "3-JUN17-14.png",
+    "size": [
+     738,
+     211
+    ],
+    "ms_page": 15,
+    "ms_img": "3-JUN17-14-ms.png",
+    "ms_size": [
+     703,
+     1391
+    ]
+   },
+   {
+    "id": "3-JUN17-15",
+    "q": 15,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Which two of A , B , C , D and E have a role in the development of social cognition? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN17-15.png",
+    "size": [
+     738,
+     288
+    ],
+    "ms_page": 17,
+    "ms_img": "3-JUN17-15-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-16",
+    "q": 16,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "A Class inclusion B Class perspective C Mirror neurons D Person permanence E Theory of mind In 1980, a book about social cognition was published in New York. The book was written by Robert L. Selman from Harvard University. The title was ‘The growth of interpersonal understanding: developmental and clinical analyses’. The book was published by Academic Press. A researcher needs to modify the above information to include Selman’s book in the references section of a scientific report. Write the full reference for this book as it should appear in the reference section of the researcher’s report."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN17-16.png",
+    "size": [
+     738,
+     231
+    ],
+    "ms_page": 17,
+    "ms_img": "3-JUN17-16-ms.png",
+    "ms_size": [
+     703,
+     627
+    ]
+   },
+   {
+    "id": "3-JUN17-17",
+    "q": 17,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Two mothers are describing how their respective babies, Billy and Milo play. Billy’s mum says, ‘When you give him anything he puts it straight in his mouth. He seems to think everything is for eating. I gave him a rattle the other day and he just chewed on it.’ Milo’s mum says, ‘Milo used to do just the same, but now he knows the difference between toys that make a rattle noise and toys that don’t. So he knows which ones to shake and which ones to chew.’ Referring to the comments about Billy and Milo, outline Piaget’s theory about schema development."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN17-17.png",
+    "size": [
+     738,
+     267
+    ],
+    "ms_page": 18,
+    "ms_img": "3-JUN17-17-ms.png",
+    "ms_size": [
+     703,
+     623
+    ]
+   },
+   {
+    "id": "3-JUN17-18",
+    "q": 18,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss what Baillargeon’s research has told us about early infant abilities."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "3-JUN17-18.png",
+    "size": [
+     738,
+     290
+    ],
+    "ms_page": 19,
+    "ms_img": "3-JUN17-18-ms.png",
+    "ms_size": [
+     703,
+     1243
+    ]
+   },
+   {
+    "id": "3-JUN17-19",
+    "q": 19,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Schizophrenia or Eating behaviour or Stress Choose one topic from Section C . Answer all questions on the topic you choose. Which of the following best describes neural correlates as an explanation for schizophrenia? Write A , B , C , or D in your answer book. A There is a correlation between brain plasticity and symptoms of schizophrenia. B There is a correlation between brain structure and function and symptoms of schizophrenia. C There is a correlation between dysfunctional thinking and symptoms of schizophrenia. D There is a correlation between size of neurons and symptoms of schizophrenia."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN17-19.png",
+    "size": [
+     738,
+     265
+    ],
+    "ms_page": 21,
+    "ms_img": "3-JUN17-19-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-20",
+    "q": 20,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Below are four evaluative statements about token economies as used in the treatment of schizophrenia. Which statement is TRUE ? Write A , B , C , or D in your answer book. A Token economies can be used effectively in any environment. B Token economies have a positive effect on thinking. C Token economies help to promote acceptable behaviours. D Token economies address the cause of the problem."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN17-20.png",
+    "size": [
+     738,
+     262
+    ],
+    "ms_page": 21,
+    "ms_img": "3-JUN17-20-ms.png",
+    "ms_size": [
+     703,
+     457
+    ]
+   },
+   {
+    "id": "3-JUN17-21",
+    "q": 21,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Jack has been diagnosed with schizophrenia. He describes his family background to his therapist: ‘I could never talk to mum. She fussed over me all the time. I tried to do what she said, but could never please her. One minute she seemed all affectionate and the next minute she would make nasty comments. My dad hated all the arguments and stayed out of it.’ Describe the family dysfunction explanation for schizophrenia and explain how Jack’s experiences can be linked to the family dysfunction explanation."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "3-JUN17-21.png",
+    "size": [
+     738,
+     272
+    ],
+    "ms_page": 22,
+    "ms_img": "3-JUN17-21-ms.png",
+    "ms_size": [
+     703,
+     1142
+    ]
+   },
+   {
+    "id": "3-JUN17-22",
+    "q": 22,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Briefly discuss two limitations of the family dysfunction explanation for schizophrenia."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN17-22.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 24,
+    "ms_img": "3-JUN17-22-ms.png",
+    "ms_size": [
+     703,
+     771
+    ]
+   },
+   {
+    "id": "3-JUN17-23",
+    "q": 23,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate the use of antipsychotic drugs to treat schizophrenia."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN17-23.png",
+    "size": [
+     738,
+     144
+    ],
+    "ms_page": 25,
+    "ms_img": "3-JUN17-23-ms.png",
+    "ms_size": [
+     703,
+     1058
+    ]
+   },
+   {
+    "id": "3-JUN17-24",
+    "q": 24,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Which of the following best describes situations where disinhibition leads to overeating? Write A , B , C , or D in your answer book. A When environmental cues trigger a loss of control. B When it would seem rude not to eat what you are given. C When you are so hungry you cannot stop eating. D When you do not care what other people think about you."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN17-24.png",
+    "size": [
+     738,
+     246
+    ],
+    "ms_page": 27,
+    "ms_img": "3-JUN17-24-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-25",
+    "q": 25,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Below are four evaluative statements about the boundary model of obesity. Which statement is TRUE ? Write A , B , C , or D in your answer book. A The model ignores the role of cognition in eating behaviour. B The model only explains the behaviour of restrained eaters. C The model takes account of biological factors in eating behaviour. D The model takes no account of the effect of motivation on eating behaviour."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "3-JUN17-25.png",
+    "size": [
+     738,
+     342
+    ],
+    "ms_page": 27,
+    "ms_img": "3-JUN17-25-ms.png",
+    "ms_size": [
+     703,
+     406
+    ]
+   },
+   {
+    "id": "3-JUN17-26",
+    "q": 26,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour continues on the next page",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Mia has been diagnosed with anorexia nervosa. She describes her family background to her therapist: ‘Mum worries about me constantly and I worry about her. She’s always asking me if I’m OK. She spends all her time thinking about me and wants to know everything I do. She even listens in when I’m on the phone. We go shopping together and swap clothes and make-up. But, it has always been the same, and we never argue at our house.’ Describe the family systems theory explanation for anorexia nervosa and explain how Mia’s experiences can be linked to family systems theory."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "3-JUN17-26.png",
+    "size": [
+     738,
+     247
+    ],
+    "ms_page": 28,
+    "ms_img": "3-JUN17-26-ms.png",
+    "ms_size": [
+     703,
+     1109
+    ]
+   },
+   {
+    "id": "3-JUN17-27",
+    "q": 27,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour continues on the next page",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Briefly discuss two limitations of the family systems theory explanation for anorexia nervosa."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "3-JUN17-27.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 30,
+    "ms_img": "3-JUN17-27-ms.png",
+    "ms_size": [
+     703,
+     838
+    ]
+   },
+   {
+    "id": "3-JUN17-28",
+    "q": 28,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour continues on the next page",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate the evolutionary explanation for food preferences."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "3-JUN17-28.png",
+    "size": [
+     738,
+     179
+    ],
+    "ms_page": 31,
+    "ms_img": "3-JUN17-28-ms.png",
+    "ms_size": [
+     703,
+     1212
+    ]
+   },
+   {
+    "id": "3-JUN17-29",
+    "q": 29,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "A steroid hormone that regulates energy use and the immune system, secreted from the adrenal glands when stress is experienced. Which of the following substances is described above? Write A , B , C , or D in your answer book. A Adrenaline B Adrenocorticotropin C Corticotropin-releasing hormone D Cortisol"
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "3-JUN17-29.png",
+    "size": [
+     738,
+     300
+    ],
+    "ms_page": 33,
+    "ms_img": "3-JUN17-29-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN17-30",
+    "q": 30,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "Below are four evaluative statements about general adaptation syndrome (GAS). Which statement is TRUE ? Write A , B , C , or D in your answer book. A It correctly explains how everyone responds in different ways to different sources of stress. B It fails to explain what happens when a person is repeatedly exposed to stress. C It is better at explaining female responses to stress than male responses to stress. D It wrongly assumes that the body responds in the same way to different sources of stress."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "3-JUN17-30.png",
+    "size": [
+     738,
+     262
+    ],
+    "ms_page": 33,
+    "ms_img": "3-JUN17-30-ms.png",
+    "ms_size": [
+     703,
+     456
+    ]
+   },
+   {
+    "id": "3-JUN17-31",
+    "q": 31,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Wally worries about work. He lies awake at night worrying that he is not good enough for the job and does not want to go to work in the morning. He thinks that his workmates laugh at him and gets embarrassed when they try to talk to him. He avoids his supervisor because he thinks that his supervisor will tell him off for not working hard enough. Describe stress inoculation therapy as a way of managing stress and explain how Wally’s stress could be managed using stress inoculation."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "3-JUN17-31.png",
+    "size": [
+     738,
+     190
+    ],
+    "ms_page": 34,
+    "ms_img": "3-JUN17-31-ms.png",
+    "ms_size": [
+     703,
+     1156
+    ]
+   },
+   {
+    "id": "3-JUN17-32",
+    "q": 32,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Briefly discuss one strength and one limitation of stress inoculation therapy as a way of managing stress."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "3-JUN17-32.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 36,
+    "ms_img": "3-JUN17-32-ms.png",
+    "ms_size": [
+     703,
+     857
+    ]
+   },
+   {
+    "id": "3-JUN17-33",
+    "q": 33,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate one or more self-report scales that have been used by psychologists to measure stress."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "3-JUN17-33.png",
+    "size": [
+     738,
+     298
+    ],
+    "ms_page": 37,
+    "ms_img": "3-JUN17-33-ms.png",
+    "ms_size": [
+     703,
+     1222
+    ]
+   },
+   {
+    "id": "3-JUN17-34",
+    "q": 34,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Aggression or Forensic Psychology or Addiction Choose one topic from Section D . Answer all questions on the topic you choose. Briefly explain how cognitive priming in the media might influence aggressive behaviour."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "3-JUN17-34.png",
+    "size": [
+     738,
+     190
+    ],
+    "ms_page": 39,
+    "ms_img": "3-JUN17-34-ms.png",
+    "ms_size": [
+     703,
+     525
+    ]
+   },
+   {
+    "id": "3-JUN17-35",
+    "q": 35,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist is investigating causes of aggressive behaviour. She interviews teenagers who have been in trouble at school. She asks them to describe their family and early childhood, recording everything that they say. She also looks at information in the teenagers’ school reports. Referring to this investigation, explain the difference between primary and secondary data."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "3-JUN17-35.png",
+    "size": [
+     738,
+     78
+    ],
+    "ms_page": 40,
+    "ms_img": "3-JUN17-35-ms.png",
+    "ms_size": [
+     703,
+     327
+    ]
+   },
+   {
+    "id": "3-JUN17-36",
+    "q": 36,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain how the psychologist could continue her investigation by carrying out thematic analysis of the interview recordings."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "3-JUN17-36.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 40,
+    "ms_img": "3-JUN17-36-ms.png",
+    "ms_size": [
+     703,
+     600
+    ]
+   },
+   {
+    "id": "3-JUN17-37",
+    "q": 37,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate evolutionary explanations for human aggression."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "3-JUN17-37.png",
+    "size": [
+     738,
+     179
+    ],
+    "ms_page": 41,
+    "ms_img": "3-JUN17-37-ms.png",
+    "ms_size": [
+     703,
+     1140
+    ]
+   },
+   {
+    "id": "3-JUN17-38",
+    "q": 38,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Forensic Psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly explain the top-down approach to offender profiling."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-38.png",
+    "size": [
+     738,
+     156
+    ],
+    "ms_page": 43,
+    "ms_img": "3-JUN17-38-ms.png",
+    "ms_size": [
+     703,
+     390
+    ]
+   },
+   {
+    "id": "3-JUN17-39",
+    "q": 39,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Forensic Psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist is investigating causes of offending. She interviews offenders who are in prison for violent crime. She asks them to describe their family and early childhood, recording everything that they say. She also looks at information in the offenders’ court and prison reports. Referring to this investigation, explain the difference between primary and secondary data."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-39.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 44,
+    "ms_img": "3-JUN17-39-ms.png",
+    "ms_size": [
+     703,
+     598
+    ]
+   },
+   {
+    "id": "3-JUN17-40",
+    "q": 40,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Forensic Psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain how the psychologist could continue her investigation by carrying out thematic analysis of the interview recordings."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-40.png",
+    "size": [
+     738,
+     80
+    ],
+    "ms_page": 45,
+    "ms_img": "3-JUN17-40-ms.png",
+    "ms_size": [
+     703,
+     435
+    ]
+   },
+   {
+    "id": "3-JUN17-41",
+    "q": 41,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Forensic Psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate cognitive explanations for offending."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-41.png",
+    "size": [
+     738,
+     133
+    ],
+    "ms_page": 46,
+    "ms_img": "3-JUN17-41-ms.png",
+    "ms_size": [
+     703,
+     1160
+    ]
+   },
+   {
+    "id": "3-JUN17-42",
+    "q": 42,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly explain how dopamine is involved in nicotine addiction."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-42.png",
+    "size": [
+     738,
+     156
+    ],
+    "ms_page": 48,
+    "ms_img": "3-JUN17-42-ms.png",
+    "ms_size": [
+     703,
+     409
+    ]
+   },
+   {
+    "id": "3-JUN17-43",
+    "q": 43,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist is investigating causes of addiction to gambling. She interviews people attending debt counselling for problem gamblers. She asks them to describe their family and early childhood, recording everything that they say. She also looks at information in the gamblers’ debt counsellor reports. Referring to this investigation, explain the difference between primary and secondary data."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-43.png",
+    "size": [
+     738,
+     80
+    ],
+    "ms_page": 49,
+    "ms_img": "3-JUN17-43-ms.png",
+    "ms_size": [
+     703,
+     337
+    ]
+   },
+   {
+    "id": "3-JUN17-44",
+    "q": 44,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain how the psychologist could continue her investigation by carrying out thematic analysis of the interview recordings."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-44.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 49,
+    "ms_img": "3-JUN17-44-ms.png",
+    "ms_size": [
+     703,
+     583
+    ]
+   },
+   {
+    "id": "3-JUN17-45",
+    "q": 45,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic Psychology or Addiction",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate cognitive theory as an explanation for gambling addiction."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "3-JUN17-45.png",
+    "size": [
+     738,
+     60
+    ],
+    "ms_page": 50,
+    "ms_img": "3-JUN17-45-ms.png",
+    "ms_size": [
+     703,
+     2881
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "3",
+  "series": "JUN18",
+  "label": "June 2018",
+  "qp": "AQA-7182-3-QP-JUN18.pdf",
+  "ms": "AQA-7182-3-MS-JUN18.pdf",
+  "er": null,
+  "total": 240,
+  "items": [
+   {
+    "id": "3-JUN18-01",
+    "q": 1,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Cultural relativism, ethnocentrism, holism and universality are four concepts relevant to issues and debates in psychology. Table 1 Definition A Appreciating that behaviour varies between cultures B Believing that some behaviours are the same for all cultures C Considering all aspects of experience, including culture D Emphasising the importance of the behaviour of one’s own culture E Understanding that whole cultures have the same experience Look at Table 1 above. • Which definition ( A-E ) best describes cultural relativism? • Which definition ( A-E ) best describes ethnocentrism? • Which definition ( A-E ) best describes holism? • Which definition ( A-E ) best describes universality? In your answer book, list the four concepts and write the appropriate letter (A-E) next to each one. A letter may only be used once."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN18-01.png",
+    "size": [
+     738,
+     520
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN18-01-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "What is a 'nomothetic approach’? Suggest one limitation of a nomothetic approach."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN18-02.png",
+    "size": [
+     738,
+     184
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN18-02-ms.png",
+    "ms_size": [
+     703,
+     868
+    ]
+   },
+   {
+    "id": "3-JUN18-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "A psychology student carried out a study of excitement at a theme park. She measured the heart rate of people waiting in the queue for a roller coaster. The student’s tutor said, ‘Using heart rate as a measure of excitement is an example of biological reductionism.’ Explain why measuring heart rate in this situation could be an example of biological reductionism."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN18-03.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 6,
+    "ms_img": "3-JUN18-03-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-04",
+    "q": 4,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Outline two non-biological ways of measuring excitement that the student could also use in this situation."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN18-04.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 6,
+    "ms_img": "3-JUN18-04-ms.png",
+    "ms_size": [
+     703,
+     718
+    ]
+   },
+   {
+    "id": "3-JUN18-05",
+    "q": 5,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one strength and one limitation of a reductionist approach in psychology."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN18-05.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 7,
+    "ms_img": "3-JUN18-05-ms.png",
+    "ms_size": [
+     703,
+     567
+    ]
+   },
+   {
+    "id": "3-JUN18-06",
+    "q": 6,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in Psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Discuss one or more ethical implications of research in psychology. Refer to at least one topic you have studied in psychology in your answer."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "3-JUN18-06.png",
+    "size": [
+     738,
+     355
+    ],
+    "ms_page": 8,
+    "ms_img": "3-JUN18-06-ms.png",
+    "ms_size": [
+     703,
+     1272
+    ]
+   },
+   {
+    "id": "3-JUN18-07",
+    "q": 7,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for Section B Relationships or Gender or Cognition and development Choose one topic from Section B . Answer all questions on the topic you choose. Briefly outline what is meant by ‘equity’ in relation to theories of romantic relationships."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN18-07.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 10,
+    "ms_img": "3-JUN18-07-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Outline an evolutionary explanation for partner preferences. Explain one limitation of an evolutionary explanation for partner preferences."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN18-08.png",
+    "size": [
+     738,
+     203
+    ],
+    "ms_page": 10,
+    "ms_img": "3-JUN18-08-ms.png",
+    "ms_size": [
+     703,
+     979
+    ]
+   },
+   {
+    "id": "3-JUN18-09",
+    "q": 9,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Researchers wished to study the link between attachment and parasocial relationships. They surveyed a stratified sample of 100 18-year-old students from four different schools. Some schools had a large number of students and others had a smaller number of students. The students were asked questions about their childhood, their feelings towards celebrities and about their friendships at school. Explain how the researchers could have obtained a stratified sample from the four different schools."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN18-09.png",
+    "size": [
+     738,
+     204
+    ],
+    "ms_page": 11,
+    "ms_img": "3-JUN18-09-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-10",
+    "q": 10,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "At the end of the survey, researchers wished to treat the students ethically. They used the following statement in their debriefing: ‘Thank you for taking part in the survey. Your data will be very useful. Have you any questions?’ Suggest two additional points that could be added to the debriefing statement to better ensure ethical treatment of the students."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN18-10.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 11,
+    "ms_img": "3-JUN18-10-ms.png",
+    "ms_size": [
+     703,
+     988
+    ]
+   },
+   {
+    "id": "3-JUN18-11",
+    "q": 11,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Discuss the attachment theory explanation for parasocial relationships. Refer to the likely findings of the study above in your answer."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "3-JUN18-11.png",
+    "size": [
+     738,
+     170
+    ],
+    "ms_page": 12,
+    "ms_img": "3-JUN18-11-ms.png",
+    "ms_size": [
+     703,
+     1362
+    ]
+   },
+   {
+    "id": "3-JUN18-12",
+    "q": 12,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly outline what is meant by ‘gender schema’."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN18-12.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 14,
+    "ms_img": "3-JUN18-12-ms.png",
+    "ms_size": [
+     703,
+     456
+    ]
+   },
+   {
+    "id": "3-JUN18-13",
+    "q": 13,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Outline social learning theory as an explanation for gender development. Explain one strength of social learning theory as an explanation for gender development."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN18-13.png",
+    "size": [
+     738,
+     221
+    ],
+    "ms_page": 15,
+    "ms_img": "3-JUN18-13-ms.png",
+    "ms_size": [
+     703,
+     813
+    ]
+   },
+   {
+    "id": "3-JUN18-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Researchers wished to study the link between androgyny and psychological health. They surveyed a stratified sample of 100 18-year-old students from four different schools. Some schools had a large number of students and others had a smaller number of students. The students were asked to rate themselves on an androgyny scale and then answered a series of questions. The questions focused on students’ self-esteem and how they felt about their relationships with others. Explain how the researchers could have obtained a stratified sample from the four different schools."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN18-14.png",
+    "size": [
+     738,
+     205
+    ],
+    "ms_page": 16,
+    "ms_img": "3-JUN18-14-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-15",
+    "q": 15,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "At the end of the survey, the researchers wished to treat the students ethically. They used the following statement in their debriefing: ‘Thank you for taking part in the survey. Your data will be very useful. Have you any questions?’ Suggest two additional points that could be added to the debriefing statement to better ensure ethical treatment of the students."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN18-15.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 16,
+    "ms_img": "3-JUN18-15-ms.png",
+    "ms_size": [
+     703,
+     886
+    ]
+   },
+   {
+    "id": "3-JUN18-16",
+    "q": 16,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Discuss Bem’s research into androgyny. Refer to the likely findings of the study above in your answer."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "3-JUN18-16.png",
+    "size": [
+     738,
+     222
+    ],
+    "ms_page": 17,
+    "ms_img": "3-JUN18-16-ms.png",
+    "ms_size": [
+     703,
+     1265
+    ]
+   },
+   {
+    "id": "3-JUN18-17",
+    "q": 17,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B continues on the next page",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly outline what Piaget meant by ‘class inclusion’."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN18-17.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 19,
+    "ms_img": "3-JUN18-17-ms.png",
+    "ms_size": [
+     703,
+     429
+    ]
+   },
+   {
+    "id": "3-JUN18-18",
+    "q": 18,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B continues on the next page",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Outline theory of mind as an explanation for autism. Explain one strength of theory of mind as an explanation for autism."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN18-18.png",
+    "size": [
+     738,
+     202
+    ],
+    "ms_page": 20,
+    "ms_img": "3-JUN18-18-ms.png",
+    "ms_size": [
+     703,
+     801
+    ]
+   },
+   {
+    "id": "3-JUN18-19",
+    "q": 19,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B continues on the next page",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Researchers wished to study the effects of scaffolding on learning. They surveyed a stratified sample of 100 18-year-old students from four different schools. Some schools had a large number of students and others had a smaller number of students. The students were asked questions about how they learn, different teaching and classroom activities, and what helps them learn. Explain how the researchers could have obtained a stratified sample from the four different schools."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN18-19.png",
+    "size": [
+     738,
+     205
+    ],
+    "ms_page": 21,
+    "ms_img": "3-JUN18-19-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-20",
+    "q": 20,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B continues on the next page",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "At the end of the survey, the researchers wished to treat the students ethically. They used the following statement in their debriefing: ‘Thank you for taking part in the survey. Your data will be very useful. Have you any questions?’ Suggest two additional points that could be added to the debriefing statement to better ensure ethical treatment of the students."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN18-20.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 21,
+    "ms_img": "3-JUN18-20-ms.png",
+    "ms_size": [
+     703,
+     901
+    ]
+   },
+   {
+    "id": "3-JUN18-21",
+    "q": 21,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B continues on the next page",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Discuss Vygotsky’s theory of cognitive development. Refer to the likely findings of the study above in your answer."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "3-JUN18-21.png",
+    "size": [
+     738,
+     307
+    ],
+    "ms_page": 22,
+    "ms_img": "3-JUN18-21-ms.png",
+    "ms_size": [
+     703,
+     1278
+    ]
+   },
+   {
+    "id": "3-JUN18-22",
+    "q": 22,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Schizophrenia or Eating behaviour or Stress Choose one topic from Section C . Answer all questions on the topic you choose. In the context of schizophrenia, outline what is meant by co-morbidity."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN18-22.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 24,
+    "ms_img": "3-JUN18-22-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-23",
+    "q": 23,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain how symptom overlap might lead to problems with the diagnosis and/or classification of schizophrenia."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN18-23.png",
+    "size": [
+     738,
+     361
+    ],
+    "ms_page": 24,
+    "ms_img": "3-JUN18-23-ms.png",
+    "ms_size": [
+     703,
+     768
+    ]
+   },
+   {
+    "id": "3-JUN18-24",
+    "q": 24,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist investigated cognitive processing in two groups of people with schizophrenia. People in Group A showed positive symptoms of schizophrenia and people in Group B showed negative symptoms of schizophrenia. Each person completed a cognitive task and was given an overall score. The psychologist then calculated average scores for each group. The results are shown in Table 2 below. Table 2 Measure of central Group A scores Group B scores tendency Mean 22.4 26 Median 22.5 22.5 Mode 22 16 Using the data in Table 2 , explain how the distribution of scores in Group A differs from the distribution of scores in Group B ."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN18-24.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 25,
+    "ms_img": "3-JUN18-24-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-25",
+    "q": 25,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss one or more biological explanations for schizophrenia."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "3-JUN18-25.png",
+    "size": [
+     738,
+     202
+    ],
+    "ms_page": 25,
+    "ms_img": "3-JUN18-25-ms.png",
+    "ms_size": [
+     703,
+     1451
+    ]
+   },
+   {
+    "id": "3-JUN18-26",
+    "q": 26,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly outline one psychological explanation for obesity."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN18-26.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 27,
+    "ms_img": "3-JUN18-26-ms.png",
+    "ms_size": [
+     703,
+     530
+    ]
+   },
+   {
+    "id": "3-JUN18-27",
+    "q": 27,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Outline one strength of the explanation you have given in your answer to Question 26 ."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN18-27.png",
+    "size": [
+     738,
+     343
+    ],
+    "ms_page": 28,
+    "ms_img": "3-JUN18-27-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-28",
+    "q": 28,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist investigated perception of foods in two groups of people. People in Group A were on a calorie-counting diet and people in Group B were on a low-fat diet. Each person completed a perception task and was given an overall score. The psychologist then calculated average scores for each group. The results are shown in Table 3 below. Table 3 Measure of central Group A scores Group B scores tendency Mean 22.4 26 Median 22.5 22.5 Mode 22 16 Using the data in Table 3 , explain how the distribution of scores in Group A differs from the distribution of scores in Group B ."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN18-28.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 28,
+    "ms_img": "3-JUN18-28-ms.png",
+    "ms_size": [
+     703,
+     621
+    ]
+   },
+   {
+    "id": "3-JUN18-29",
+    "q": 29,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss one or more biological explanations for anorexia nervosa."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "3-JUN18-29.png",
+    "size": [
+     738,
+     151
+    ],
+    "ms_page": 29,
+    "ms_img": "3-JUN18-29-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "3-JUN18-30",
+    "q": 30,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Briefly outline one therapy used to manage stress."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN18-30.png",
+    "size": [
+     738,
+     56
+    ],
+    "ms_page": 30,
+    "ms_img": "3-JUN18-30-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-31",
+    "q": 31,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Outline one limitation of the therapy in your answer to Question 30 ."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN18-31.png",
+    "size": [
+     738,
+     322
+    ],
+    "ms_page": 30,
+    "ms_img": "3-JUN18-31-ms.png",
+    "ms_size": [
+     703,
+     886
+    ]
+   },
+   {
+    "id": "3-JUN18-32",
+    "q": 32,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist investigated workplace stress in two groups of people. People in Group A were employed by a company and people in Group B were self-employed. Each person completed a stress test and was given an overall score. The psychologist then calculated average scores for each group. The results are shown in Table 4 below. Table 4 Measure of central Group A scores Group B scores tendency Mean 22.4 26 Median 22.5 22.5 Mode 22 16 Using the data in Table 4 , explain how the distribution of scores in Group A differs from the distribution of scores in Group B ."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN18-32.png",
+    "size": [
+     738,
+     76
+    ],
+    "ms_page": 31,
+    "ms_img": "3-JUN18-32-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-33",
+    "q": 33,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss the role of stress in illness."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9,
+     10
+    ],
+    "img": "3-JUN18-33.png",
+    "size": [
+     738,
+     336
+    ],
+    "ms_page": 31,
+    "ms_img": "3-JUN18-33-ms.png",
+    "ms_size": [
+     703,
+     1385
+    ]
+   },
+   {
+    "id": "3-JUN18-34",
+    "q": 34,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for Section D Aggression or Forensic psychology or Addiction Choose one topic from Section D . Answer all questions on the topic you choose. Which two of the following statements are TRUE? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "3-JUN18-34.png",
+    "size": [
+     738,
+     280
+    ],
+    "ms_page": 33,
+    "ms_img": "3-JUN18-34-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-35",
+    "q": 35,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A Aggression involves high MAOA gene activity B Aggression is influenced by the amygdala C The amygdala is located in the prefrontal cortex D The MAOA gene affects levels of testosterone E The MAOA gene influences levels of serotonin Some people suggest that the media influences aggression through desensitisation. Evaluate desensitisation as an explanation for aggression."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "3-JUN18-35.png",
+    "size": [
+     738,
+     358
+    ],
+    "ms_page": 33,
+    "ms_img": "3-JUN18-35-ms.png",
+    "ms_size": [
+     703,
+     910
+    ]
+   },
+   {
+    "id": "3-JUN18-36",
+    "q": 36,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "John was arrested for fighting with supporters of a rival team after a football match. He explained to the police officer why he was aggressive. The police officer noted John’s comments in her notebook. Table 5 below shows some of John’s comments. Table 5 The players were fighting on the pitch Our team lost again – it’s not fair Supporters of the other team ganged up on us I was with my mates – we were all punching at once Everyone else was fighting, so I just joined in Discuss one or more social psychological explanations for aggression. Refer to some of the comments in Table 5 in your answer."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "3-JUN18-36.png",
+    "size": [
+     738,
+     170
+    ],
+    "ms_page": 34,
+    "ms_img": "3-JUN18-36-ms.png",
+    "ms_size": [
+     703,
+     1365
+    ]
+   },
+   {
+    "id": "3-JUN18-37",
+    "q": 37,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Which two of the following statements about Eysenck’s theory of the criminal personality are TRUE ? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "3-JUN18-37.png",
+    "size": [
+     738,
+     279
+    ],
+    "ms_page": 36,
+    "ms_img": "3-JUN18-37-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-38",
+    "q": 38,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A The criminal personality avoids sensation-seeking situations B The criminal personality cannot be conditioned easily C The criminal personality has a high level of introversion D The criminal personality has an over-aroused nervous system E The criminal personality scores highly on neuroticism Evaluate the atavistic form explanation for offending."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "3-JUN18-38.png",
+    "size": [
+     738,
+     337
+    ],
+    "ms_page": 36,
+    "ms_img": "3-JUN18-38-ms.png",
+    "ms_size": [
+     703,
+     881
+    ]
+   },
+   {
+    "id": "3-JUN18-39",
+    "q": 39,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "A group of probation and prison officers attended a training session on how to deal with offenders. They each offered suggestions and the group leader wrote some of the suggestions on a flip chart. Table 6 below shows some of the suggestions. Table 6 Get him to talk about what makes him angry Make him do something to help the victim Give him points for TV time when he behaves well Teach him how to calm himself down Teach him the link between behaviour and consequences Discuss one or more ways of dealing with offending behaviour. Refer to some of the suggestions in Table 6 in your answer."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11,
+     12
+    ],
+    "img": "3-JUN18-39.png",
+    "size": [
+     738,
+     221
+    ],
+    "ms_page": 37,
+    "ms_img": "3-JUN18-39-ms.png",
+    "ms_size": [
+     703,
+     1357
+    ]
+   },
+   {
+    "id": "3-JUN18-40",
+    "q": 40,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Which two of the following statements best describe the effects of tolerance? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "3-JUN18-40.png",
+    "size": [
+     738,
+     279
+    ],
+    "ms_page": 39,
+    "ms_img": "3-JUN18-40-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN18-41",
+    "q": 41,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A Tolerance arises when you have taken the drug for some time B Tolerance decreases the desire for the drug C Tolerance is when you feel bad effects if you stop taking the drug D Tolerance means that more of the drug is needed to have an effect E Tolerance means that you need the drug in order to feel normal Evaluate Prochaska’s model of behaviour change."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "3-JUN18-41.png",
+    "size": [
+     738,
+     340
+    ],
+    "ms_page": 39,
+    "ms_img": "3-JUN18-41-ms.png",
+    "ms_size": [
+     703,
+     897
+    ]
+   },
+   {
+    "id": "3-JUN18-42",
+    "q": 42,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "A team of health workers attended a meeting about how to help a client who wants to give up smoking. They each offered suggestions and the team leader wrote some of the suggestions on a flip chart. Table 7 below shows some of the suggestions. Table 7 Describe all the horrid things smoking is doing to her body Remind her to keep using the patches Make her smoke until she is feeling sick Teach her how to say ‘No’ when someone offers her a cigarette Tell her to take the pills so she won’t want a cigarette Discuss one or more ways of reducing addiction. Refer to some of the suggestions in Table 7 in your answer."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "3-JUN18-42.png",
+    "size": [
+     738,
+     66
+    ],
+    "ms_page": 40,
+    "ms_img": "3-JUN18-42-ms.png",
+    "ms_size": [
+     703,
+     3044
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "3",
+  "series": "JUN19",
+  "label": "June 2019",
+  "qp": "AQA-7182-3-QP-JUN19.pdf",
+  "ms": "AQA-7182-3-MS-JUN19.pdf",
+  "er": null,
+  "total": 240,
+  "items": [
+   {
+    "id": "3-JUN19-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Explain what psychologists mean by socially sensitive research."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN19-01.png",
+    "size": [
+     738,
+     190
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN19-01-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Most early psychologists focused on causal explanations and argued that behaviour was determined by either internal or external influences. In the 1960s, some psychologists chose to focus more on the role of free will in behaviour. More recently, there has been a broad shift back to more deterministic thinking, but this time with the focus on biology and cognitive processes. Referring to the text above, explain what is meant by a paradigm shift."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN19-02.png",
+    "size": [
+     738,
+     59
+    ],
+    "ms_page": 5,
+    "ms_img": "3-JUN19-02-ms.png",
+    "ms_size": [
+     703,
+     933
+    ]
+   },
+   {
+    "id": "3-JUN19-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Which two of the following are examples of ethnocentrism? Write the two correct letters in your answer book."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "3-JUN19-03.png",
+    "size": [
+     738,
+     317
+    ],
+    "ms_page": 6,
+    "ms_img": "3-JUN19-03-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-04",
+    "q": 4,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "A Issues and debates in psychology",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "When a Chinese researcher: A assumes findings from research in other countries also apply to people in China. chooses to carry out research with people from China rather than with people B from other countries. expects people from other countries to behave in the same way as people from C China. D thinks that people from China are superior to people from other countries. treats people from China in the same way that she treats people from other E countries. Discuss the nature-nurture debate in psychology."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "3-JUN19-04.png",
+    "size": [
+     738,
+     280
+    ],
+    "ms_page": 6,
+    "ms_img": "3-JUN19-04-ms.png",
+    "ms_size": [
+     703,
+     1334
+    ]
+   },
+   {
+    "id": "3-JUN19-05",
+    "q": 5,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Relationships or Gender or Cognition and development Choose one topic from Section B . Answer all questions on the topic you choose. Outline and briefly discuss the relationship between sexual selection and human reproductive behaviour."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN19-05.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 8,
+    "ms_img": "3-JUN19-05-ms.png",
+    "ms_size": [
+     703,
+     1272
+    ]
+   },
+   {
+    "id": "3-JUN19-06",
+    "q": 6,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Relationships",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate the social exchange theory of romantic relationships."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN19-06.png",
+    "size": [
+     738,
+     141
+    ],
+    "ms_page": 10,
+    "ms_img": "3-JUN19-06-ms.png",
+    "ms_size": [
+     703,
+     950
+    ]
+   },
+   {
+    "id": "3-JUN19-07",
+    "q": 7,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and briefly discuss Freud’s theory of the Oedipus complex as an explanation for gender development in boys."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN19-07.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 11,
+    "ms_img": "3-JUN19-07-ms.png",
+    "ms_size": [
+     703,
+     967
+    ]
+   },
+   {
+    "id": "3-JUN19-08",
+    "q": 8,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Gender",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate Kohlberg’s explanation for gender development."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN19-08.png",
+    "size": [
+     738,
+     139
+    ],
+    "ms_page": 12,
+    "ms_img": "3-JUN19-08-ms.png",
+    "ms_size": [
+     703,
+     967
+    ]
+   },
+   {
+    "id": "3-JUN19-09",
+    "q": 9,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and briefly discuss the role of the mirror neuron system in social cognition."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "3-JUN19-09.png",
+    "size": [
+     738,
+     59
+    ],
+    "ms_page": 13,
+    "ms_img": "3-JUN19-09-ms.png",
+    "ms_size": [
+     703,
+     992
+    ]
+   },
+   {
+    "id": "3-JUN19-10",
+    "q": 10,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "B Relationships or Gender or Cognition and development",
+    "option": "Cognition and development",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate Piaget’s research in relation to the pre-operational stage of intellectual development."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "3-JUN19-10.png",
+    "size": [
+     738,
+     357
+    ],
+    "ms_page": 14,
+    "ms_img": "3-JUN19-10-ms.png",
+    "ms_size": [
+     703,
+     1289
+    ]
+   },
+   {
+    "id": "3-JUN19-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for Section C Schizophrenia or Eating behaviour or Stress Choose one topic from Section C . Answer all questions on the topic you choose. Name and briefly outline one negative symptom of schizophrenia."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN19-11.png",
+    "size": [
+     738,
+     227
+    ],
+    "ms_page": 16,
+    "ms_img": "3-JUN19-11-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-12",
+    "q": 12,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "In a study of communication, researchers used a language rating scale to compare two groups of participants. Participants in Group A were a volunteer sample of people from a self-help group for people with schizophrenia. Participants in Group B , the control group, were a volunteer sample of people who attended a community centre. The researchers used an inferential statistical test to see if there was a significant difference in language rating between the two groups. Explain why a Mann-Whitney test is an appropriate choice of statistical test in this situation and a Spearman’s test is not."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN19-12.png",
+    "size": [
+     738,
+     72
+    ],
+    "ms_page": 16,
+    "ms_img": "3-JUN19-12-ms.png",
+    "ms_size": [
+     703,
+     698
+    ]
+   },
+   {
+    "id": "3-JUN19-13",
+    "q": 13,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one reason why there might be a problem of bias and generalisation in this study. How could the researchers modify their study to deal with this problem?"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "3-JUN19-13.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 17,
+    "ms_img": "3-JUN19-13-ms.png",
+    "ms_size": [
+     703,
+     412
+    ]
+   },
+   {
+    "id": "3-JUN19-14",
+    "q": 14,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Schizophrenia",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss the use of an interactionist approach in explaining and treating schizophrenia."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "3-JUN19-14.png",
+    "size": [
+     738,
+     159
+    ],
+    "ms_page": 18,
+    "ms_img": "3-JUN19-14-ms.png",
+    "ms_size": [
+     703,
+     1172
+    ]
+   },
+   {
+    "id": "3-JUN19-15",
+    "q": 15,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Identify and briefly outline one psychological explanation for anorexia nervosa."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN19-15.png",
+    "size": [
+     738,
+     226
+    ],
+    "ms_page": 20,
+    "ms_img": "3-JUN19-15-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-16",
+    "q": 16,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "In a study of body image, researchers used a body image rating scale to compare two groups of participants. Participants in Group A were a volunteer sample of people who attended a self-help group for people with eating disorders. Participants in Group B , the control group, were a volunteer sample of people who attended a community centre. The researchers used an inferential statistical test to see if there was a significant difference in body image rating between the two groups. Explain why a Mann-Whitney test is an appropriate choice of statistical test in this situation and a Spearman’s test is not."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN19-16.png",
+    "size": [
+     738,
+     70
+    ],
+    "ms_page": 20,
+    "ms_img": "3-JUN19-16-ms.png",
+    "ms_size": [
+     703,
+     699
+    ]
+   },
+   {
+    "id": "3-JUN19-17",
+    "q": 17,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one reason why there might be a problem of bias and generalisation in this study. How could the researchers modify their study to deal with this problem?"
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "3-JUN19-17.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 21,
+    "ms_img": "3-JUN19-17-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-18",
+    "q": 18,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C Schizophrenia or Eating behaviour or Stress",
+    "option": "Eating behaviour",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Describe and evaluate genetic and neural explanations for obesity."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "3-JUN19-18.png",
+    "size": [
+     738,
+     209
+    ],
+    "ms_page": 21,
+    "ms_img": "3-JUN19-18-ms.png",
+    "ms_size": [
+     703,
+     1475
+    ]
+   },
+   {
+    "id": "3-JUN19-19",
+    "q": 19,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Name one type of drug used to treat stress and briefly outline how it functions."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN19-19.png",
+    "size": [
+     738,
+     226
+    ],
+    "ms_page": 23,
+    "ms_img": "3-JUN19-19-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-20",
+    "q": 20,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "In a study of stress, researchers used a stress rating scale to compare two groups of participants. Participants in Group A were a volunteer sample of people who attended a self-help group for people with stress. Participants in Group B , the control group, were a volunteer sample of people who attended a community centre. The researchers used an inferential statistical test to see if there was a significant difference in stress rating between the two groups. Explain why a Mann-Whitney test is an appropriate choice of statistical test in this situation and a Spearman’s test is not."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN19-20.png",
+    "size": [
+     738,
+     71
+    ],
+    "ms_page": 23,
+    "ms_img": "3-JUN19-20-ms.png",
+    "ms_size": [
+     703,
+     682
+    ]
+   },
+   {
+    "id": "3-JUN19-21",
+    "q": 21,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain one reason why there might be a problem of bias and generalisation in this study. How could the researchers modify their study to deal with this problem?"
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "3-JUN19-21.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 24,
+    "ms_img": "3-JUN19-21-ms.png",
+    "ms_size": [
+     703,
+     412
+    ]
+   },
+   {
+    "id": "3-JUN19-22",
+    "q": 22,
+    "marks": 16,
+    "essay": false,
+    "stem": "",
+    "section": "C continues on the next page",
+    "option": "Stress",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Discuss the role of personality type and hardiness in stress."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "3-JUN19-22.png",
+    "size": [
+     738,
+     379
+    ],
+    "ms_page": 25,
+    "ms_img": "3-JUN19-22-ms.png",
+    "ms_size": [
+     703,
+     1202
+    ]
+   },
+   {
+    "id": "3-JUN19-23",
+    "q": 23,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Aggression or Forensic psychology or Addiction Choose one topic from Section D . Answer all questions on the topic you choose. A psychologist used a set of negative images to assess violent attitudes before and after participants played a 30-minute computer game. In a repeated measures design, 15 participants were tested before and after playing the game using a single set of images. Explain how two sets of images could be used in this study and why this would be an improvement."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN19-23.png",
+    "size": [
+     738,
+     146
+    ],
+    "ms_page": 27,
+    "ms_img": "3-JUN19-23-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-24",
+    "q": 24,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Each participant had a different total score in the before condition, where the maximum score was 40 and the median score was 23. How many of the participants had a score < the median in the before condition? Explain your answer."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN19-24.png",
+    "size": [
+     738,
+     207
+    ],
+    "ms_page": 27,
+    "ms_img": "3-JUN19-24-ms.png",
+    "ms_size": [
+     703,
+     769
+    ]
+   },
+   {
+    "id": "3-JUN19-25",
+    "q": 25,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Researchers observed two brightly coloured male Siamese fighting fish. The fish were in separate tanks with a slide screen between the tanks so the fish could not see each other. When the slide screen was raised so that the fish could see each other, they both reacted by puffing themselves up to appear larger. The fish also puffed themselves up when a small, brightly coloured piece of card was displayed alongside the tank. Describe what is meant by a fixed action pattern. Refer to the study above in your answer."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "3-JUN19-25.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 28,
+    "ms_img": "3-JUN19-25-ms.png",
+    "ms_size": [
+     703,
+     917
+    ]
+   },
+   {
+    "id": "3-JUN19-26",
+    "q": 26,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D Aggression or Forensic psychology or Addiction",
+    "option": "Aggression",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate the dispositional explanation for institutional aggression in prisons."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "3-JUN19-26.png",
+    "size": [
+     738,
+     319
+    ],
+    "ms_page": 29,
+    "ms_img": "3-JUN19-26-ms.png",
+    "ms_size": [
+     703,
+     899
+    ]
+   },
+   {
+    "id": "3-JUN19-27",
+    "q": 27,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist used a set of negative images to assess angry attitudes before and after participants took part in a 30-minute anger management session. In a repeated measures design, 15 participants were tested before and after the session using a single set of images. Explain how two sets of images could be used in this study and why this would be an improvement."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN19-27.png",
+    "size": [
+     738,
+     146
+    ],
+    "ms_page": 30,
+    "ms_img": "3-JUN19-27-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-28",
+    "q": 28,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Each participant had a different total score in the before condition, where the maximum score was 40 and the median score was 23. How many of the participants had a score < the median in the before condition? Explain your answer."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN19-28.png",
+    "size": [
+     738,
+     207
+    ],
+    "ms_page": 30,
+    "ms_img": "3-JUN19-28-ms.png",
+    "ms_size": [
+     703,
+     767
+    ]
+   },
+   {
+    "id": "3-JUN19-29",
+    "q": 29,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Researchers studied three generations of several families, noting the frequency and type of offending. They found that sons and grandsons of offenders often committed similar crimes themselves. The researchers also interviewed people who knew the families, such as friends and neighbours. Most friends and neighbours were not concerned by the offending behaviour, and some said it was a good way to behave in the circumstances. Describe differential association theory in the context of offending. Refer to the study above in your answer."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "3-JUN19-29.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 31,
+    "ms_img": "3-JUN19-29-ms.png",
+    "ms_size": [
+     703,
+     969
+    ]
+   },
+   {
+    "id": "3-JUN19-30",
+    "q": 30,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Forensic psychology",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate official statistics and/or victim surveys as ways of measuring crime."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "3-JUN19-30.png",
+    "size": [
+     738,
+     253
+    ],
+    "ms_page": 32,
+    "ms_img": "3-JUN19-30-ms.png",
+    "ms_size": [
+     703,
+     918
+    ]
+   },
+   {
+    "id": "3-JUN19-31",
+    "q": 31,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A psychologist used a set of negative images to assess attitudes to smoking before and after participants took part in a 30-minute covert sensitisation session. In a repeated measures design, 15 participants were tested before and after the session using a single set of images. Explain how two sets of images could be used in this study and why this would be an improvement."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN19-31.png",
+    "size": [
+     738,
+     146
+    ],
+    "ms_page": 33,
+    "ms_img": "3-JUN19-31-ms.png",
+    "ms_size": null
+   },
+   {
+    "id": "3-JUN19-32",
+    "q": 32,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Each participant had a different total score in the before condition, where the maximum score was 40 and the median score was 23. How many of the participants had a score < the median in the before condition? Explain your answer."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN19-32.png",
+    "size": [
+     738,
+     226
+    ],
+    "ms_page": 33,
+    "ms_img": "3-JUN19-32-ms.png",
+    "ms_size": [
+     703,
+     769
+    ]
+   },
+   {
+    "id": "3-JUN19-33",
+    "q": 33,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Researchers studied the role of learning in gambling. Using a computer programme, they manipulated the predictability of ‘wins’ on different machines. For example, some machines were set to pay out after 2 minutes of play and others, on average, after every tenth bet. The researchers found a link between gambling behaviour and the setting of the machine. They also found that on certain machines, people would carry on betting for a long time after the last win. Describe learning theory as applied to gambling. Refer to the study above in your answer."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN19-33.png",
+    "size": [
+     738,
+     79
+    ],
+    "ms_page": 34,
+    "ms_img": "3-JUN19-33-ms.png",
+    "ms_size": [
+     703,
+     935
+    ]
+   },
+   {
+    "id": "3-JUN19-34",
+    "q": 34,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "D continues on the next page",
+    "option": "Addiction",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Outline and evaluate personality as a risk factor in the development of addiction."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "3-JUN19-34.png",
+    "size": [
+     738,
+     60
+    ],
+    "ms_page": 35,
+    "ms_img": "3-JUN19-34-ms.png",
+    "ms_size": [
+     703,
+     851
     ]
    }
   ]

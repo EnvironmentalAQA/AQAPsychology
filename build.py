@@ -1,6 +1,6 @@
 """Build the whole site.
 
-    python build.py                 # everything (6 mock papers for Papers 1 and 2, 4 for Paper 3)
+    python build.py                 # everything (10 mock papers for Papers 1 and 2, 6 for Paper 3)
     python build.py --no-pdf        # HTML only (fast)
     python build.py --mocks 8       # more mock papers per paper (Paper 3: two thirds as many)
 
@@ -159,7 +159,7 @@ def paper_of(code):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-pdf", action="store_true")
-    ap.add_argument("--mocks", type=int, default=6)
+    ap.add_argument("--mocks", type=int, default=10)
     args = ap.parse_args()
 
     qs, ms, notes, eqs = load_bank()

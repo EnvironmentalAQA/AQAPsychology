@@ -24,7 +24,10 @@ OUT_JSON = os.path.join(ROOT, "data", "past.json")
 IMG = os.path.join(ROOT, "past", "img")
 PDFDATA = os.path.join(ROOT, "past", "pdfdata")
 TOTALS = {"1": 96, "2": 96, "3": 240}
-SERIES_ORDER = ["SPEC", "SPEC2", "NOV20", "NOV21", "JUN22", "JUN23", "JUN24", "JUN25"]
+# (paper, series, question, part) -> marks.  7182/3 specimen Q14 (self-report limitation) is [2 marks] in the mark scheme;
+# the question paper's floating tags give the parser 1.
+MARK_FIXES = {("3", "SPEC", 14, None): 2}
+SERIES_ORDER = ["SPEC", "SPEC2", "JUN17", "JUN18", "JUN19", "NOV20", "NOV21", "JUN22", "JUN23", "JUN24", "JUN25"]
 X0, X1 = 44, 536          # content column (the right margin holds "do not write" boxes)
 
 
@@ -477,6 +480,11 @@ def main():
                 if len(ps) == 1 and ps[0]["part"] is None and ps[0]["marks"] == 0 and \
                         sum(x["marks"] for x in per_q.get(qn - 1, [])) == 1:
                     ps[0]["marks"] = 1
+        # Mark tags the layout parser attaches to the wrong question, checked against the mark scheme.
+        for p in parts:
+            fix = MARK_FIXES.get((paper, series, p["q"], p["part"]))
+            if fix is not None:
+                p["marks"] = fix
         qnums = sorted({p["q"] for p in parts})
         essay_q = None
         total = 0

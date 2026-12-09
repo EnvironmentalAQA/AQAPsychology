@@ -6,9 +6,11 @@ standard-format documents (not the modified/enlarged MQP papers) and save them u
 
     AQA-7182-{1|2|3}-{QP|MS|ER}-{NOV20..JUN25|SPEC|SPEC2}.pdf, AQA-7182-SPEC.pdf
 
+June 2017-2019 (QP and MS only) come from Physics & Maths Tutor, as AQA no longer hosts them.
+
 Usage: python tools/fetch_aqa.py    (re-runnable: skips files already present)
 """
-import os, re, json, urllib.request
+import os, re, json, urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = "https://www.aqa.org.uk/subjects/psychology/a-level/psychology-7182/assessment-resources"
@@ -44,6 +46,16 @@ def main():
         name = clean_name(m.group(1))
         if name and name not in rows:
             rows[name] = {"name": name, "orig": m.group(1), "url": m.group(2)}
+    # AQA no longer hosts June 2017-2019; Physics & Maths Tutor keeps the question papers and mark schemes
+    # (no examiners' reports for those years).
+    for year in (2017, 2018, 2019):
+        for paper in (1, 2, 3):
+            for kind in ("QP", "MS"):
+                name = f"AQA-7182-{paper}-{kind}-JUN{year % 100}.pdf"
+                orig = f"June {year} {kind} - Paper {paper} AQA Psychology A-level.pdf"
+                url = (f"https://pmt.physicsandmathstutor.com/download/Psychology/A-level/Past-Papers/AQA/Paper-{paper}/"
+                       + urllib.parse.quote(orig))
+                rows.setdefault(name, {"name": name, "orig": orig, "url": url})
     for r in sorted(rows.values(), key=lambda r: r["name"]):
         path = os.path.join(OUT, r["name"])
         if os.path.exists(path) and os.path.getsize(path) > 10000:
