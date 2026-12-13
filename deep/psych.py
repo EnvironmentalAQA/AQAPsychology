@@ -44,7 +44,7 @@ STRESS = svg(820, 420,
 )
 STRESS_CAPS = [
     "A stressor is perceived; the <b>hypothalamus</b> recognises the threat and activates two systems.",
-    "<b>SAM pathway</b> (acute stress): the hypothalamus activates the <b>sympathetic branch of the ANS</b>, which stimulates the <b>adrenal medulla</b>.",
+    "<b>Sympathomedullary pathway (SAM)</b> (acute stress): the hypothalamus activates the <b>sympathetic branch of the ANS</b>, which stimulates the <b>adrenal medulla</b>.",
     "The adrenal medulla releases <b>adrenaline</b> into the bloodstream: heart rate and blood pressure rise, glucose is released, breathing speeds up and digestion slows. Fight or flight within seconds.",
     "<b>HPA axis</b> (chronic stress): the hypothalamus releases <b>CRH</b>, stimulating the <b>pituitary</b> to release <b>ACTH</b>, which travels in the blood to the <b>adrenal cortex</b>.",
     "The adrenal cortex releases <b>cortisol</b>: a steady supply of glucose (energy) and lower pain sensitivity, but it <b>suppresses the immune system</b> when prolonged.",
@@ -114,7 +114,7 @@ DEEP = [
              ("tip", "The <b>central executive</b> is the model's weakest part: it is vague, and its capacity is never measured. Saying so, with the reason, is a strong AO3 point."),
              ("check", [("Why does doing two visual tasks at once impair performance?", "Both use the visuo-spatial sketchpad, which has a limited capacity.")]),
          ]),
-    dict(topic="str-physiology", title="SAM and HPA: the two stress responses animated",
+    dict(topic="str-physiology", title="The sympathomedullary pathway and the HPA axis, animated",
          intro="Name every structure and hormone <b>in order</b>. The difference between the acute and chronic response is what separates top answers.",
          blocks=[
              ("anim", "The physiology of stress", STRESS, STRESS_CAPS),
