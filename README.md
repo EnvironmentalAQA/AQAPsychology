@@ -8,6 +8,7 @@ Built the same way as the other Stanley Studying Section sites: everything in `s
 python tools/fetch_aqa.py                # papers, mark schemes, reports (specimens, Nov 2020 – June 2025)
 python tools/past.py --crops --pdfdata     # split every paper into questions; crops + print data (always pass both flags)
 python build.py                            # whole site (add --no-pdf for a fast HTML-only build)
+python tools/context.py                   # after build.py: re-cut the questions in data/context.json so each shows its own scenario / insert page
 ```
 
 Preview: the `aqapsy-site` launch configuration (port 8800).
