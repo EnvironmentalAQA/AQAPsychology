@@ -251,7 +251,7 @@ QUESTIONS = [
     ]),
     Q("RM-44", "rm-data", title="Interpreting a scattergram", parts=[
         P("The scattergram shows scores for social anxiety and number of close friends for 12 students. Describe the relationship shown.", 2,
-          ["A negative correlation", "Moderately strong: as social anxiety increases, number of close friends decreases"], d=1,
+          ["A negative correlation", "Strong: as social anxiety increases, number of close friends decreases"], d=1,
           figs=[C("Social anxiety score", "Number of close friends", {"Students": [(12, 9), (18, 8), (20, 9), (25, 7), (30, 6), (34, 7), (38, 5), (41, 4), (45, 5), (50, 3), (54, 2), (58, 3)]}, style="points")]),
         P("Explain why a Spearman's rho test rather than Pearson's r might be used to analyse these data.", 2,
           ["The anxiety scores come from a rating scale, which is ordinal data", "Pearson's r requires interval data / a normal distribution"], d=3),

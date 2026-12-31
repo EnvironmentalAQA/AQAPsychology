@@ -69,7 +69,7 @@ NOTES = [
         (D, [
             "Reciprocity: infants and caregivers take turns in interactions; alert phases signal readiness (Feldman and Eidelman 2007). Brazelton (1975) described a 'dance'.",
             "Interactional synchrony: Meltzoff and Moore (1977) – infants of 2–3 weeks imitated facial and hand gestures; Isabella et al. (1989) found more synchrony with better-quality attachment.",
-            "Schaffer and Emerson's stages: <b>asocial</b> (0–8 weeks), <b>indiscriminate</b> (2–7 months), <b>specific</b> (around 7 months; stranger and separation anxiety), <b>multiple</b> (by 1 year 29% had multiple attachments; by 18 months 87%).",
+            "Schaffer and Emerson's stages: <b>asocial</b> (0–8 weeks), <b>indiscriminate</b> (2–7 months), <b>specific</b> (around 7 months; stranger and separation anxiety), <b>multiple</b> (29% within a month of the first specific attachment; 87% by 18 months).",
             "Fathers: Grossmann et al. (2002) – quality of fathers' play predicted adolescent attachment; Field (1978) – primary caregiver fathers behave like mothers (more smiling, imitating).",
         ]),
         (A, [
@@ -119,13 +119,13 @@ NOTES = [
     Note("later-relationships", [
         (D, [
             "Internal working model shapes later relationships with friends, partners and one's own children.",
-            "Childhood friendships: Kerns (1994) – securely attached children form better friendships. Bullying: Myron-Wilson and Smith (1998) – avoidant children more likely to be victims, disorganised more likely to be bullies.",
+            "Childhood friendships: Kerns (1994) – securely attached children form better friendships. Bullying: Myron-Wilson and Smith (1998) – avoidant children more likely to be victims, insecure-resistant more likely to be bullies.",
             "Hazan and Shaver (1987): 620 replies to a newspaper 'love quiz'; secure adults had longer, happier relationships; avoidant adults feared intimacy.",
             "Parenting: Bailey et al. (2007) – mothers' attachment to their own mothers predicted their babies' attachment.",
         ]),
         (A, [
             "Most evidence is correlational and retrospective; other factors (temperament, parenting style) may explain both early and later behaviour.",
-            "Determinism: the idea that early attachment fixes later life is too strong – Simpson et al. (2007) found it is not always predictive.",
+            "Determinism: the idea that early attachment fixes later life is too strong – the Regensburg study (Becker-Stoll et al. 2008) found no continuity between attachment at age 1 and age 16.",
         ]),
     ]),
     Note("abnormality", [

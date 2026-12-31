@@ -194,7 +194,7 @@ QUESTIONS = [
         P("Discuss research into circadian rhythms.", 16,
           lv(16) + ["AO1: Circadian rhythms last about 24 hours; sleep-wake cycle, body temperature",
                     "AO1: Siffre's cave studies; Aschoff and Wever - bunker study, cycles of 24-25 hours",
-                    "AO1: Folkard et al.: Kate Aldcroft in a cave for 25 days - could not adapt to a 22-hour cycle",
+                    "AO1: Folkard et al.: 12 people lived in a dark cave for 3 weeks while the clocks were sped up to a 22-hour day - only one could adapt",
                     "AO3: Practical application: shift work - desynchronisation, poor concentration (Boivin et al.); heart disease risk",
                     "AO3: Chronotherapeutics: timing of drug delivery",
                     "AO3: Small, unrepresentative samples (Siffre alone)",

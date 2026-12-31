@@ -31,7 +31,7 @@ NOTES = [
             "<b>Scientific emphasis on causal explanations</b>: the basis of science is that every event has a cause; prediction and control.",
         ]),
         (E, [
-            "Free will has face validity and is linked to good mental health (Roberts et al. 1987 – fatalistic adolescents at greater risk of depression).",
+            "Free will has face validity and is linked to good mental health (Roberts et al. 2000 – fatalistic adolescents at greater risk of depression).",
             "Determinism is consistent with science, but hard determinism conflicts with the legal system (moral responsibility) and is unfalsifiable.",
             "Libet (1985): brain activity preceded the conscious decision to move, suggesting decisions may be determined before awareness.",
         ]),

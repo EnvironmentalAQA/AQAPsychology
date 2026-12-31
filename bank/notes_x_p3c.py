@@ -22,7 +22,7 @@ NOTES = [
             "Wood et al. (1994) meta-analysis of 97 studies: minorities seen as consistent were most influential.",
             "Nemeth (1986): flexible minorities who compromised were more persuasive than rigid ones.",
             "Steps in social change through minority influence: drawing attention (e.g. 1960s civil rights marches) → consistency (repeated protests) → deeper processing (people think about the injustice) → augmentation principle (risks taken increase impact) → snowball effect (Civil Rights Act 1964) → social cryptomnesia.",
-            "Social norms interventions use majority influence: telling students most do not binge drink (Linkenbach and Perkins 2003, Montana – 41% fewer drink-driving).",
+            "Social norms interventions use majority influence: telling young adults that most of them do not drink and drive (Perkins et al. 2010, Montana – drink-driving fell by 13.7%).",
         ]),
         (A, [
             "Minority influence research uses artificial tasks with no real consequences, so it may not reflect how minorities influence real issues.",
@@ -46,7 +46,7 @@ NOTES = [
     ]),
     Note("eat-obesity", [
         (D, [
-            "Genetic: Stunkard et al. (1990) adoption study – BMI of adoptees correlated with biological parents; FTO gene.",
+            "Genetic: Stunkard et al. (1986) adoption study – BMI of adoptees correlated with biological parents; FTO gene.",
             "Neural: low serotonin and dopamine reward deficiency (Wang et al. 2001 – fewer D2 receptors in obese people).",
             "<b>Restraint theory</b> (Herman and Mack 1975): restrained eaters who diet become more likely to overeat – the 'what the hell' effect.",
             "<b>Disinhibition</b>: loss of control in response to emotional cues (stress) or external cues (food availability).",
@@ -54,7 +54,7 @@ NOTES = [
             "Why dieting fails: denial makes food more desirable (Wegner's ironic processes), restriction leads to binges, biological set points. Success: avoiding denial, setting realistic goals, social support (Redden 2008: detail focus).",
         ]),
         (A, [
-            "Psychological explanations have support (Wardle et al. 1992: restrained eaters lost no more weight than non-dieters), but the interaction with biological factors is complex.",
+            "Psychological explanations have support (Wardle and Beales 1988: obese women on a restrained diet ate more than those exercising or untreated), but the interaction with biological factors is complex.",
             "Most evidence is from lab studies with milkshakes and ice cream, lacking ecological validity.",
         ]),
     ]),
@@ -100,7 +100,7 @@ NOTES = [
             "MAOA-L gene (warrior gene): Brunner et al. (1993) – Dutch family males with a MAOA mutation; Caspi et al. (2002) – MAOA-L plus childhood maltreatment predicted antisocial behaviour (diathesis–stress).",
             "Twin studies: Coccaro et al. (1997) – 50% heritability of direct aggression.",
             "Ethology: Lorenz – ritual signalling; Tinbergen (1951) – stickleback fish attacked red-bellied models (sign stimulus triggers an FAP).",
-            "Evolutionary: Buss (1993) – sexual jealousy leads to mate retention strategies; Wilson et al. (2003) – direct guarding linked to partner violence. Bullying as an adaptive strategy (Volk et al. 2012).",
+            "Evolutionary: Buss (1993) – sexual jealousy leads to mate retention strategies; Wilson et al. (1995) – direct guarding linked to partner violence. Bullying as an adaptive strategy (Volk et al. 2012).",
         ]),
     ]),
     Note("agg-social", [
@@ -117,8 +117,8 @@ NOTES = [
     ]),
     Note("agg-institutional", [
         (D, [
-            "Dispositional: importation model (Irwin and Cressey 1962) – prisoners bring in values and norms. DeLisi et al. (2004) – gang members more likely to be violent in prison.",
-            "Situational: deprivation model (Sykes 1958) – loss of liberty, autonomy, goods, heterosexual relations and security cause aggression. Kimmel and Martin (2003): overcrowding, poor staff training.",
+            "Dispositional: importation model (Irwin and Cressey 1962) – prisoners bring in values and norms. DeLisi et al. (2011) – juvenile inmates with histories of trauma, substance abuse and violence were more violent; but DeLisi et al. (2004) – gang members were no more violent than other inmates.",
+            "Situational: deprivation model (Sykes 1958) – loss of liberty, autonomy, goods, heterosexual relations and security cause aggression. Cunningham et al. (2010): many inmate homicides in Texas prisons were linked to deprivations (drugs, relationships, possessions).",
             "Media: Gentile et al. (2004) – exposure to violent video games associated with more fights; Anderson and Bushman (2001) meta-analysis. Cognitive priming, desensitisation (Krahé et al. 2011 – lower physiological arousal), disinhibition.",
         ]),
     ]),
@@ -136,7 +136,7 @@ NOTES = [
     Note("for-explanations", [
         (D, [
             "Atavistic form (Lombroso 1876): criminals as genetic throwbacks with features (heavy brow, strong jaw, sloping forehead). Goring (1913) found no differences – theory discredited but shifted criminology to science.",
-            "Genetic: Lange (1929) – 10 of 13 MZ twins both criminal; Christiansen (1977) – 33% MZ concordance vs 12% DZ. Diathesis–stress. Neural: Raine et al. (1997) – lower prefrontal activity in murderers; mirror neuron deficits.",
+            "Genetic: Lange (1929) – 10 of 13 MZ twins both criminal; Christiansen (1977) – 35% MZ concordance vs 13% DZ for males. Diathesis–stress. Neural: Raine et al. (1997) – lower prefrontal activity in murderers; mirror neuron deficits.",
             "Eysenck: criminal personality is extravert, neurotic and psychotic; biological basis (ANS underarousal); socialisation fails.",
             "Cognitive: Kohlberg – offenders at the pre-conventional level (Palmer and Hollin 1998); cognitive distortions – hostile attribution bias, minimalisation.",
             "Differential association theory (Sutherland 1939): crime learned through interactions with others (attitudes and techniques).",
@@ -146,7 +146,7 @@ NOTES = [
     Note("for-dealing", [
         (D, [
             "Custodial sentencing aims: deterrence (individual and general), incapacitation, retribution, rehabilitation. Psychological effects: stress, depression, institutionalisation, prisonisation; suicide risk.",
-            "Recidivism: about 25% of adult offenders in England reoffend within a year; higher for short sentences.",
+            "Recidivism: about 25% of all adult offenders in England and Wales reoffend within a year, but the rate is much higher for people released from prison, especially after short sentences.",
             "Behaviour modification: token economy – reinforce desirable behaviour (Hobbs and Holt 1976); easy to implement but may not transfer outside prison.",
             "Anger management: cognitive preparation, skill acquisition, application practice (Novaco); Keen et al. (2000) found improved awareness of anger.",
             "Restorative justice: offender and victim meet; focus on repairing harm; Strang et al. (2013) – reduced reoffending; needs the offender to show remorse and the victim to participate.",
@@ -155,7 +155,7 @@ NOTES = [
     Note("add-describing", [
         (D, [
             "Physical dependence: withdrawal symptoms when the substance stops (sweating, nausea for nicotine). Psychological dependence: compulsion to use for pleasure or relief. Tolerance: reduced response requiring a higher dose.",
-            "Risk factors: genetic (Vink et al. 2005 – 75% heritability for smoking initiation), stress (self-medication), personality (impulsivity, neuroticism), family influence (parental attitudes – Bahr et al. 2005), peers (social identity theory).",
+            "Risk factors: genetic (Vink et al. 2005 – 75% heritability for nicotine dependence, 44% for smoking initiation), stress (self-medication), personality (impulsivity, neuroticism), family influence (parental attitudes – Bahr et al. 2005), peers (social identity theory).",
         ]),
     ]),
     Note("add-explanations", [
