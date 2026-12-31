@@ -174,7 +174,7 @@ QUESTIONS = [
     ]),
     Q("ATT-05", "strange-situation", title="The Strange Situation", parts=[
         P("Outline the procedure Ainsworth used in the Strange Situation.", 4,
-          ["Controlled observation in a laboratory playroom with 1-2 year olds", "Eight episodes of about 3 minutes: e.g. mother leaves, stranger enters, mother returns",
+          ["Controlled observation in a laboratory playroom with infants of about 12-18 months", "Eight episodes of about 3 minutes: e.g. mother leaves, stranger enters, mother returns",
            "Measures: proximity seeking, exploration/secure base, stranger anxiety, separation anxiety, reunion behaviour",
            "Observers record behaviour every 15 seconds; high inter-rater reliability"], d=1),
         P("Explain one criticism of the Strange Situation as a measure of attachment.", 3,

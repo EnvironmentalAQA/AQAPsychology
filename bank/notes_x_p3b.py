@@ -11,7 +11,7 @@ NOTES = [
             "<b>Positive symptoms</b> (additional experiences): hallucinations, delusions. <b>Negative symptoms</b> (loss of usual abilities): avolition, speech poverty (alogia).",
             "Diagnosis: DSM-5 requires one positive symptom; ICD-11 two or more negative symptoms possible.",
             "Reliability and validity issues: <b>co-morbidity</b> (depression, substance abuse), <b>symptom overlap</b> (bipolar disorder), <b>culture bias</b> (African-Caribbean men in the UK over-diagnosed), <b>gender bias</b> (men diagnosed more; women function better – Cotton et al. 2009).",
-            "Cheniaux et al. (2009): inter-rater reliability of diagnosis was poor (one psychiatrist diagnosed 26 using ICD vs 13 by another).",
+            "Cheniaux et al. (2009): inter-rater reliability of diagnosis was poor (of 100 patients one psychiatrist diagnosed 26 using DSM and the other 13; using ICD they diagnosed 44 and 24).",
         ]),
         (W, [
             "Define reliability and validity, then give specific research evidence for each problem.",
