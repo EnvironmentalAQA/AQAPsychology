@@ -254,7 +254,8 @@ def parse_ms(path):
             if not (q == last[0] and p > last[1] or last[0] < q <= last[0] + 4) or q > 60:
                 continue
             last = (q, p)
-            above = [y for y in hl if y < l["y"] - 1]
+            # a rule far above the label is the page header's, not this row's (several short questions share a page)
+            above = [y for y in hl if l["y"] - 60 < y < l["y"] - 1]
             top = above[-1] if above else l["y"] - 6
             hd = [h for h in heads if h < top + 2 and top - h < 45]
             if hd:
@@ -558,7 +559,7 @@ def main():
                     if crops or pdfdata:
                         st = (mine[0][0], mine[0][1] + 6)
                         sp = (later[0][0], later[0][1] + 6) if later else None
-                        mregs = regions(msdoc, st, sp, top_default=40, skip_blank=False)
+                        mregs = regions(msdoc, st, sp, top_default=55, skip_blank=False)
                         if not later:   # last question: stop at the end of the table on its last page
                             mregs = mregs[:4]
                         if crops:
