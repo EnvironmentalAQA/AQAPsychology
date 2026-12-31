@@ -21,7 +21,7 @@ NOTES = [
             "Wundt: some aspects were scientific (standardised instructions), but introspection is subjective, so not replicable.",
         ]),
         (W, [
-            "Outline the mediational processes in order and say which two are <b>cognitive</b> (attention, retention) and which are behavioural (reproduction, motivation).",
+            "Outline the mediational processes in order and say which two relate to <b>learning</b> the behaviour (attention, retention) and which two to <b>performing</b> it (motor reproduction, motivation).",
             "When applying conditioning to a scenario, label every term from the scenario: 'the dentist's drill (NS) was paired with pain (UCS)…'.",
         ]),
     ], keys=[("Introspection", "Examining one's own conscious thoughts and feelings."), ("Vicarious reinforcement", "Learning through seeing another person rewarded."),

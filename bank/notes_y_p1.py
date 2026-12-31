@@ -35,7 +35,7 @@ NOTES = [
         "Situational explanations: agentic state (acting as an agent of authority, feeling no personal responsibility) versus autonomous state; agentic shift; binding factors; legitimacy of authority (hierarchical structure).",
         "Dispositional explanation: the authoritarian personality (Adorno et al, 1950) measured on the F-scale; rooted in a strict upbringing, displaced hostility, rigid thinking.",
     ], [
-        "Support for agentic state: Blass and Schmitt (1997) found students blamed the experimenter more than the participant for harm.",
+        "Support for agentic state: Blass and Schmitt (2001) found students blamed the experimenter more than the participant for harm.",
         "Legitimacy explains cultural differences: Kilham and Mann (1974) found 16% obedience in Australian women; Mantell (1971) 85% in Germany.",
         "Milgram's research lacks internal validity: Perry (2013) found many participants believed the shocks were fake.",
         "Authoritarian personality limitations: correlation not causation; cannot explain obedience in whole societies (Nazi Germany).",

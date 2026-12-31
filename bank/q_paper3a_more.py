@@ -198,7 +198,7 @@ QUESTIONS = [
                    "AO3: Cole and Leets: insecure-resistant people most likely to form PSRs; but McCutcheon et al. found no link with attachment type",
                    "AO3: Absorption-addiction model describes rather than explains",
                    "AO3: Research uses self-report and is mostly correlational",
-                   "AO3: Cultural similarity in research (Schiappa et al.) supports a general explanation"], d=3),
+                   "AO3: Cultural similarity in research (Schmid and Klimmt - similar attachment to Harry Potter in Germany and Mexico) supports a general explanation"], d=3),
     ]),
     # ================================================================== Gender
     Q("GEN-05", "gen-biology", title="Atypical sex chromosome patterns", parts=[

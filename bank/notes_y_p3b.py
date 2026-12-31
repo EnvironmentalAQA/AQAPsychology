@@ -11,7 +11,7 @@ def N(topic, pts):
 NOTES = [
     N("free-will", [
         "Libet et al (1983): a readiness potential appeared about half a second before participants reported deciding to move – used as evidence for determinism; counter-point: participants could still 'veto' the action, and the task (flexing a wrist) is trivial.",
-        "Roberts et al (1981): people with an internal locus of control (a belief in free will) had better mental health – shows the belief in free will has practical value even if it is an illusion.",
+        "Roberts et al (2000): adolescents with a strong belief in fatalism were at greater risk of depression – shows the belief in free will has practical value even if it is an illusion.",
         "Use in essays: link to approaches – humanistic (free will), biological and behaviourist (hard determinism), psychodynamic (psychic determinism), cognitive and SLT (soft determinism).",
         "Elaboration pattern: 'This suggests... However... Therefore the most valid position is soft determinism, because it reconciles scientific causation with moral responsibility.'",
     ]),
@@ -89,7 +89,7 @@ NOTES = [
         "Mirror neurons: Rizzolatti et al found neurons in macaques that fire when performing and observing actions; may underlie empathy; but human evidence is indirect.",
     ]),
     N("scz-classification", [
-        "DSM-5 requires two or more symptoms for at least a month; ICD-10/11 needs one positive symptom.",
+        "DSM-5 requires at least two symptoms, one of which must be positive; under ICD two or more negative symptoms can be enough.",
         "Reliability: Cheniaux et al (2009) found psychiatrists disagreed on diagnosis (inter-rater reliability low).",
         "Validity: Cheniaux et al found schizophrenia diagnosed more under ICD than DSM – suggesting over- or under-diagnosis.",
         "Gender bias: men diagnosed more; possibly because women have better interpersonal functioning (Cotton et al 2009). Culture bias: African-Caribbean people in the UK much more likely to be diagnosed – hearing voices may be culturally normal.",
@@ -167,7 +167,7 @@ NOTES = [
     ]),
     N("for-profiling", [
         "Top-down: FBI typology of organised and disorganised offenders. Bottom-up: Canter's investigative psychology; geographical profiling (circle theory).",
-        "Evaluation: Copson (1995) found profiling useful in only 3% of cases; Canter's model is more scientific.",
+        "Evaluation: Copson (1995) found police thought the advice useful in 83% of cases, but it led to the offender in only 3%; Canter's model is more scientific.",
         "Measuring crime: official statistics (underreporting), victim surveys (Crime Survey for England and Wales), offender surveys.",
     ]),
     N("for-explanations", [
